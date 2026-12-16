@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+
+  document.documentElement.classList.add('js');
+  if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js-motion');
+  }
+</script>
+<title>HYgreen GOMOW: Landing Page | Jakob Picciotto</title>
+<meta name="description" content="Wrote the pre-launch waitlist page for HYgreen’s robot mower, and the headlines its survey tested.">
+
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="canonical" href="https://work.jakobpicciotto.com/projects/hygreen-gomow/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jakob Picciotto">
+<meta property="og:title" content="HYgreen GOMOW: Landing Page | Jakob Picciotto">
+<meta property="og:description" content="Wrote the pre-launch waitlist page for HYgreen’s robot mower, and the headlines its survey tested.">
+<meta property="og:url" content="https://work.jakobpicciotto.com/projects/hygreen-gomow/">
+<meta property="og:image" content="https://work.jakobpicciotto.com/assets/images/projects/hygreen-gomow-hero.webp">
+
+<meta property="og:image:width" content="1390">
+<meta property="og:image:height" content="920">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HYgreen GOMOW: Landing Page | Jakob Picciotto">
+<meta name="twitter:description" content="Wrote the pre-launch waitlist page for HYgreen’s robot mower, and the headlines its survey tested.">
+<meta name="twitter:image" content="https://work.jakobpicciotto.com/assets/images/projects/hygreen-gomow-hero.webp">
+
+<script src="/assets/debug/browser.js"></script>
+<link rel="preload" href="/assets/fonts/Raleway-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SourceSans3-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/images/logos/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+
+
+
+
+
+</head>
+<body class="project-page">
+  
+  <script>
+    var _qs = new URLSearchParams(location.search);
+    var layout = _qs.get('layout');
+    if (/^(static|synced|interleaved)$/.test(layout || '')) document.body.classList.add('layout-' + layout);
+</script>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="site-logo" aria-label="Jakob Picciotto">
+      <svg class="site-logo-img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1938.35 289.61" aria-hidden="true">
+        <defs>
+          <linearGradient id="logo-gradient-light" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#4DB6AC"/>
+            <stop offset=".55" stop-color="#199488"/>
+            <stop offset="1" stop-color="#00796B"/>
+          </linearGradient>
+          <linearGradient id="logo-gradient-dark" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#B2DFDB"/>
+            <stop offset=".55" stop-color="#5DBDB4"/>
+            <stop offset="1" stop-color="#26A69A"/>
+          </linearGradient>
+        </defs>
+        <g>
+          <path class="logo-monogram logo-monogram-light" fill="url(#logo-gradient-light)" fill-rule="evenodd" d="M88,0H128V224H88ZM198,0H238V288H198ZM128,112H198V152H128ZM238,0A66,66 0 0 1 238,132L238,92A26,26 0 0 0 238,40ZM128,224A64,64 0 0 1 0,224L40,224A24,24 0 0 0 88,224Z"/>
+          <path class="logo-monogram logo-monogram-dark" fill="url(#logo-gradient-dark)" fill-rule="evenodd" d="M88,0H128V224H88ZM198,0H238V288H198ZM128,112H198V152H128ZM238,0A66,66 0 0 1 238,132L238,92A26,26 0 0 0 238,40ZM128,224A64,64 0 0 1 0,224L40,224A24,24 0 0 0 88,224Z"/>
+          <g class="logo-text" fill="currentColor">
+            <path d="M482.89,211.42c-4.06,0-7.91-.62-11.54-1.84-3.63-1.23-6.89-3.13-9.78-5.69l9.3-14.59c1.18,1.17,2.62,2.06,4.33,2.64,1.71.59,3.42.88,5.13.88,2.78,0,5.18-.99,7.21-2.97,2.03-1.98,3.05-4.52,3.05-7.61v-86.24h21.48v84.64c0,4.49-.75,8.63-2.24,12.42-1.5,3.79-3.55,7.05-6.17,9.78-2.62,2.72-5.72,4.83-9.3,6.33-3.58,1.5-7.4,2.24-11.46,2.24ZM490.58,84.3v-21.32h21.48v21.32h-21.48Z"/>
+            <path d="M554.54,181.6c-4.06,0-7.85-.67-11.38-2-3.53-1.33-6.57-3.21-9.14-5.61-2.56-2.4-4.57-5.21-6.01-8.42-1.44-3.21-2.16-6.73-2.16-10.58s.88-7.61,2.65-10.98,4.22-6.22,7.37-8.58c3.15-2.35,6.92-4.19,11.3-5.53,4.38-1.33,9.19-2,14.43-2,3.74,0,7.4.32,10.98.96,3.58.64,6.76,1.55,9.54,2.73v-4.81c0-5.56-1.58-9.83-4.73-12.82-3.15-2.99-7.83-4.49-14.03-4.49-4.49,0-8.87.8-13.14,2.4-4.28,1.6-8.66,3.96-13.14,7.05l-6.57-13.63c10.79-7.16,22.44-10.74,34.95-10.74s21.45,2.96,28.13,8.9c6.68,5.93,10.02,14.51,10.02,25.73v26.13c0,2.24.4,3.85,1.2,4.81.8.96,2.11,1.5,3.93,1.6v18.27c-3.63.75-6.79,1.12-9.46,1.12-4.06,0-7.19-.91-9.38-2.72-2.19-1.82-3.55-4.22-4.09-7.21l-.48-4.65c-3.74,4.92-8.28,8.66-13.63,11.22-5.35,2.56-11.06,3.85-17.15,3.85ZM560.63,165.89c3.63,0,7.08-.64,10.34-1.92,3.26-1.28,5.8-2.99,7.61-5.13,2.35-1.82,3.53-3.85,3.53-6.09v-9.62c-2.56-.96-5.35-1.74-8.34-2.32-2.99-.59-5.88-.88-8.66-.88-5.56,0-10.1,1.26-13.63,3.77-3.53,2.51-5.29,5.69-5.29,9.54,0,3.63,1.39,6.65,4.17,9.06,2.78,2.4,6.2,3.61,10.26,3.61Z"/>
+            <path d="M681.01,180l-24.37-36.39-11.54,11.38v25.01h-21.48V62.98h21.48v71.01l33.66-37.83h22.92l-31.26,35.59,33.5,48.25h-22.92Z"/>
+            <path d="M747.53,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM725.57,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,4.99-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M853.65,181.6c-6.41,0-12.13-1.44-17.15-4.33-5.02-2.88-8.98-6.84-11.86-11.86v14.59h-18.75V62.98h21.48v47.77c2.99-5.13,6.92-9.11,11.78-11.94,4.86-2.83,10.55-4.25,17.07-4.25,5.45,0,10.42,1.18,14.91,3.53,4.49,2.35,8.36,5.5,11.62,9.46,3.26,3.96,5.77,8.6,7.53,13.95,1.76,5.35,2.65,10.96,2.65,16.83s-.99,11.76-2.97,16.99c-1.98,5.24-4.73,9.81-8.26,13.71-3.53,3.9-7.69,6.97-12.5,9.22s-9.99,3.37-15.55,3.37ZM847.72,163.33c3.42,0,6.57-.67,9.46-2,2.89-1.33,5.34-3.13,7.37-5.37,2.03-2.24,3.61-4.86,4.73-7.85,1.12-2.99,1.68-6.2,1.68-9.62s-.54-6.68-1.6-9.78c-1.07-3.1-2.59-5.82-4.57-8.18-1.98-2.35-4.3-4.22-6.97-5.61-2.67-1.39-5.61-2.08-8.82-2.08-4.81,0-9.11,1.58-12.9,4.73-3.79,3.15-6.71,7.03-8.74,11.62v20.04c.75,2.14,1.84,4.06,3.29,5.77,1.44,1.71,3.07,3.18,4.89,4.41,1.82,1.23,3.79,2.19,5.93,2.89,2.14.7,4.22,1.04,6.25,1.04Z"/>
+            <path d="M957.84,181.6c-6.63,0-12.4-1.47-17.31-4.41-4.92-2.94-8.76-6.92-11.54-11.94v48.89h-21.48v-118.14h18.75v14.43c3.1-4.91,7.11-8.79,12.02-11.62,4.91-2.83,10.58-4.25,16.99-4.25,5.66,0,10.9,1.15,15.71,3.45,4.81,2.3,8.95,5.4,12.42,9.3,3.47,3.9,6.2,8.5,8.18,13.79,1.98,5.29,2.97,10.88,2.97,16.75s-.91,11.81-2.73,17.15c-1.82,5.34-4.36,9.99-7.61,13.95-3.26,3.96-7.13,7.05-11.62,9.3-4.49,2.24-9.4,3.37-14.75,3.37ZM950.63,163.33c3.21,0,6.17-.69,8.9-2.08,2.73-1.39,5.05-3.26,6.97-5.61,1.92-2.35,3.42-5.08,4.49-8.18,1.07-3.1,1.6-6.3,1.6-9.62,0-3.53-.59-6.81-1.76-9.86-1.18-3.05-2.81-5.69-4.89-7.93s-4.54-4.01-7.37-5.29c-2.83-1.28-5.91-1.92-9.22-1.92-2.03,0-4.12.35-6.25,1.04-2.14.7-4.12,1.68-5.93,2.97-1.82,1.28-3.45,2.78-4.89,4.49-1.44,1.71-2.54,3.58-3.29,5.61v19.72c1.92,4.81,4.86,8.79,8.82,11.94,3.95,3.15,8.23,4.73,12.82,4.73Z"/>
+            <path d="M1009.13,84.3v-21.32h21.48v21.32h-21.48ZM1009.13,180v-84h21.48v84h-21.48Z"/>
+            <path d="M1044.71,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1134.32,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1230.02,84.3v-21.32h21.48v21.32h-21.48ZM1230.02,180v-84h21.48v84h-21.48Z"/>
+            <path d="M1309.68,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1287.72,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,5-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1417.23,175.67c-2.89,1.28-6.41,2.56-10.58,3.85-4.17,1.28-8.55,1.92-13.14,1.92-2.99,0-5.8-.38-8.42-1.12-2.62-.75-4.92-1.95-6.89-3.61-1.98-1.66-3.55-3.79-4.73-6.41-1.18-2.62-1.76-5.8-1.76-9.54v-48.25h-11.06v-16.51h11.06v-27.25h21.48v27.25h17.63v16.51h-17.63v41.04c0,2.99.77,5.1,2.32,6.33,1.55,1.23,3.45,1.84,5.69,1.84s4.43-.37,6.57-1.12c2.14-.75,3.85-1.39,5.13-1.92l4.33,16.99Z"/>
+            <path d="M1478.78,175.67c-2.89,1.28-6.41,2.56-10.58,3.85-4.17,1.28-8.55,1.92-13.14,1.92-2.99,0-5.8-.38-8.42-1.12-2.62-.75-4.92-1.95-6.89-3.61-1.98-1.66-3.55-3.79-4.73-6.41-1.18-2.62-1.76-5.8-1.76-9.54v-48.25h-11.06v-16.51h11.06v-27.25h21.48v27.25h17.63v16.51h-17.63v41.04c0,2.99.77,5.1,2.33,6.33,1.55,1.23,3.45,1.84,5.69,1.84s4.43-.37,6.57-1.12c2.14-.75,3.85-1.39,5.13-1.92l4.33,16.99Z"/>
+            <path d="M1526.71,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.39,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.33,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1504.75,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,4.99-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1584.58,180v-23.08h17.63v23.08h-17.63Z"/>
+            <path d="M1615.83,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1749.52,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1727.56,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,5-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1938.35,180h-21.48v-47.13c0-6.73-1.15-11.65-3.45-14.75-2.3-3.1-5.48-4.65-9.54-4.65-4.28,0-8.28,1.63-12.02,4.89-3.74,3.26-6.41,7.51-8.01,12.74v48.89h-21.48v-47.13c0-6.73-1.15-11.65-3.45-14.75-2.3-3.1-5.48-4.65-9.54-4.65s-8.15,1.6-11.94,4.81c-3.79,3.21-6.49,7.43-8.1,12.66v49.05h-21.48v-84h19.4v15.55c3.1-5.45,7.35-9.64,12.74-12.58,5.4-2.94,11.57-4.41,18.51-4.41s12.5,1.71,16.35,5.13c3.85,3.42,6.3,7.64,7.37,12.66,3.42-5.77,7.75-10.18,12.98-13.22,5.23-3.05,11.22-4.57,17.95-4.57,5.13,0,9.35.96,12.66,2.88,3.31,1.92,5.88,4.44,7.69,7.53,1.82,3.1,3.07,6.63,3.77,10.58.69,3.96,1.04,7.96,1.04,12.02v52.42Z"/>
+          </g>
+        </g>
+      </svg>
+    </a>
+    <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+      <defs>
+        <filter id="glass-refract" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="5" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+    <svg class="icon-sprite" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 5.5 L8 12 L14.5 18.5"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.5 5.5 L16 12 L9.5 18.5"/></symbol>
+  <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="M5.5 14.5 L12 8 L18.5 14.5"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M5.5 9.5 L12 16 L18.5 9.5"/></symbol>
+  <symbol id="i-caret-down" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-inline" viewBox="0 0 18 12"><path d="M1 6h15m-4.5-4.5L16 6l-4.5 4.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="i-verified" viewBox="0 0 40 40"><path d="M19.998 3.094L14.638 0l-2.972 5.15H5.432v6.354L0 14.64 3.094 20 0 25.359l5.432 3.137v6.354h6.234L14.638 40l5.36-3.094L25.358 40l2.97-5.15h6.234v-6.354L40 25.359 36.905 20 40 14.641l-5.438-3.137V5.15h-6.234L25.359 0l-5.36 3.094z" fill="#1DA1F2"/><path d="M17.204 27.822l-6.626-6.428 2.744-2.664 3.882 3.764 8.272-8.018 2.744 2.664-11.016 10.682z" fill="#fff"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-1.64 20.87v-7.34H7.7V12h2.66V9.69c0-2.63 1.57-4.09 3.97-4.09 1.15 0 2.35.2 2.35.2v2.59h-1.32c-1.3 0-1.71.81-1.71 1.64V12h2.91l-.47 3.03h-2.44v7.34A10.5 10.5 0 0 0 12 1.5z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.35" cy="6.65" r="1.15" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></symbol>
+</svg>
+
+    <nav class="site-nav">
+      
+      <a href="/projects/" class="nav-link" data-nav="projects">Projects</a>
+      
+      
+    </nav>
+    <a href="#contact" class="nav-contact" data-nav="contact" aria-label="Contact">
+      <svg class="nav-contact-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <rect x="2.25" y="4.25" width="15.5" height="11.5" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3.5 6.5l6.5 4.6 6.5-4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="nav-contact-label">Contact</span>
+    </a>
+    <script>
+      (function() {
+        var path = location.pathname;
+        var active = path.startsWith('/projects') || path.startsWith('/craft') || path.startsWith('/industries') ? 'projects'
+                   : path.startsWith('/about') ? 'about'
+                   : null;
+        if (active) document.querySelector('[data-nav="' + active + '"]').classList.add('active');
+      })();
+</script>
+  </div>
+</header>
+<script src="/assets/js/header-glass.js" defer></script>
+<script src="/assets/js/nav-submenu.js" defer></script>
+<script src="/assets/js/chrome-tuck.js" defer></script>
+
+
+    <nav class="project-hud" aria-label="Project navigation">
+      <div class="container project-hud-inner">
+        
+        
+        <div class="hud-side">
+          
+          <a class="hud-prev" href="/projects/blipone/" aria-label="Prev blipOne">
+            <span class="hud-prev-arrow" aria-hidden="true">&larr;</span>
+            <span class="hud-prev-label">Prev</span>
+            <span class="hud-prev-title">blipOne</span>
+          </a>
+          
+        </div>
+        <div class="hud-center">
+          <div class="hud-identity">
+            <span class="hud-title">HYgreen GOMOW</span>
+            
+            
+          </div>
+          <span class="hud-section" aria-hidden="true"></span>
+        </div>
+        <div class="hud-actions">
+          
+          <a class="hud-next" href="/projects/turbospezial/" aria-label="Next EINS Electric BMX Cruiser">
+            <span class="hud-next-label">Next</span>
+            <span class="hud-next-title">EINS Electric BMX Cruiser</span>
+            <span class="hud-next-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          
+          <button class="hud-top" type="button" aria-label="Back to top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-up"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+
+  <main class="main-content">
+    
+    
+    <section class="project-hero-section hero-scrolly hero-scrolly--scrim-boost" data-hero-handoff style="--hero-scrim-boost: 1.2; --hero-scrim-bottom: 1.6;">
+      <div class="scrolly-scene" data-scene="1">
+        <div class="scrolly-bg">
+          
+          <picture>
+            <source media="(max-width: 760px)" srcset="/assets/images/projects/hygreen-gomow-bg-mobile.webp" width="1000" height="1500">
+            <img id="glass-source-hero" src="/assets/images/projects/hygreen-gomow-bg-desktop.webp" alt="" width="2400" height="1350" fetchpriority="high" decoding="async">
+          </picture>
+          
+          <div class="scrolly-overlay"></div>
+        </div>
+      </div>
+
+      <div class="scrolly-content">
+
+        <div class="scrolly-step" data-step="hero">
+          <div class="container">
+            <h1 class="project-title">HYgreen GOMOW</h1>
+
+            
+            
+            
+            <a href="#campaign-walkthrough" class="hero-campaign-link hero-campaign-link--centered hero-campaign-link--below-title hero-campaign-link--sample">
+              Skip to work sample ↓
+            </a>
+            
+            
+
+            <div class="hero-above-fold">
+              <div class="project-info-card">
+                <div class="hero-card-top">
+                  
+                  <div class="hero-role">
+                    <span class="info-card-label">My Role</span>
+                    <span class="hero-role-value">Senior Copywriter</span>
+                    
+                    <span class="hero-role-agency-credit">at
+                      <img src="/assets/images/logos/Rainfactory_logo.webp"
+                           alt="Rainfactory"
+                           width="450" height="98"
+                           
+                           class="hero-role-agency-logo">
+                    </span>
+                    
+                  </div>
+                  
+
+                  
+                  <div class="hero-client">
+                    <span class="info-card-label">Client</span>
+                    <div class="client-logos">
+                      <img src="/assets/images/logos/hygreen-logo.webp"
+                           alt="HYgreen"
+                           width="700" height="155"
+                           
+                           class="client-logo">
+                      
+                    </div>
+                  </div>
+                  
+                </div>
+
+                
+                <p class="impact-summary">Wrote the pre-launch waitlist page for HYgreen’s robot mower, and the headlines its <span class="tie">survey tested.</span></p>
+                
+
+                
+                <div class="hero-deliverables">
+                  <span class="info-card-label">Deliverables</span>
+                  <div class="info-card-deliverables">
+                    
+                    
+                    
+                    <a href="#campaign-walkthrough" class="deliverable-badge deliverable-badge--link">Landing Page</a>
+                    
+                    
+
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
+          
+        </div>
+
+        
+
+        
+        
+        
+
+        
+
+        <div class="scrolly-bottom-fade" aria-hidden="true"></div>
+      </div>
+
+    </section>
+
+    
+
+
+    
+
+    
+
+    
+
+    
+    <section id="pre-launch" class="prelaunch-section" data-hud-label="Pre-Launch">
+      
+      
+      
+
+
+      
+      
+      
+      <div class="plsb-runway" id="pre-launch-board">
+      <div class="plsb-stage" role="region" aria-roledescription="carousel" aria-label="Pre-launch story highlights">
+      
+      <div class="plsb plsb--xl" role="group" tabindex="0" aria-label="Pre-launch story beats">
+        
+        
+        
+        <article class="plsb-panel plsb-panel--media" aria-roledescription="slide" aria-label="Before the launch">
+
+          
+          <div class="plsb-canvas plsb-canvas--establish plsb-canvas--stack-m plsb-canvas--scrim-strong" style=" --plsb-scrim-boost: 1.5;">
+            
+            
+            <picture>
+              
+              <source media="(max-width: 760px)" srcset="/assets/images/projects/hygreen-gomow-bg-mobile.webp">
+              
+              
+              <img class="plsb-canvas-media" src="/assets/images/projects/hygreen-gomow-bg-desktop.webp"
+                   alt="A white HYgreen GOMOW robot mower with a lime skirt on a front lawn at dusk, its headlights on, stepping stones leading to a lit doorway behind it." loading="lazy"
+                   width="2400" height="1350"
+                   style="--canvas-pos: 100% 60%;">
+            </picture>
+            
+            <div class="plsb-canvas-scrim plsb-canvas-scrim--establish" aria-hidden="true"></div>
+            
+            
+            <div class="prelaunch-heading prelaunch-heading--canvas">
+              
+              <h2 class="prelaunch-title">Turning features into free time</h2>
+              
+              <p class="prelaunch-thesis">GOMOW came with satellite mapping, a camera, and a solar station. But lawn owners mainly just wanted their <span class="tie">time back!</span></p>
+              
+              
+              
+              
+
+              
+              <div class="plsb-delivered" style="--i: 1">
+                <b class="plsb-delivered-title">I delivered</b>
+                <ul aria-label="I delivered">
+                  
+                  <li><img src="/assets/images/projects/icon-page-leadgen.webp" alt="" loading="lazy" width="354" height="448"><span>Lead generation page</span></li>
+                  
+                  <li><img src="/assets/images/projects/icon-survey.webp" alt="" loading="lazy" width="448" height="448"><span>Survey headlines</span></li>
+                  
+                </ul>
+              </div>
+              
+            </div>
+          </div>
+          
+
+
+          
+        </article>
+        
+        
+        
+        
+        <article class="plsb-panel plsb-panel--bg" style=" --bg-scrim-m: 1.35; --bg-pos: 72% 50%;" data-dwell="12000" aria-roledescription="slide" aria-label="Which line sells a robot mower?">
+
+          
+
+
+          
+          
+          
+          <div class="plsb-bg" aria-hidden="true">
+            <img src="/assets/images/projects/hygreen-gomow-reading.webp" alt="" loading="lazy">
+            <div class="plsb-bg-scrim"></div>
+          </div>
+          
+          
+          
+          
+          
+
+          
+
+
+          
+
+          
+          
+          
+          
+          
+          
+          
+          <div class="plsb-body">
+            <div class="plsb-copy">
+              
+              <h3>Which line sells a robot mower?</h3>
+              
+              
+              
+              <p>I wrote a few ways to describe GOMOW for a survey of lawn owners. Two tied for first, and the highlighted one grew into the waitlist <span class="tie">page’s headline.</span></p>
+              
+              
+              
+              
+              
+
+              
+              
+            </div>
+
+            
+            <div class="plsb-vis plsb-vis--survey">
+              <div class="plsb-survey" role="img"
+                   aria-label="Research receipts: 124 lawn owners picked a favorite; “Quiet, Automatic, and Self-Charging Solar-Powered Smart Lawn Mower” 24.2%; “The Reliable, Set-&amp;-Forget Automated Lawn Mower” 24.2%; “The Solar-Powered, Safe, &amp; Smart Robotic Lawn Mower” 16.1%; “Autonomous Mowing for a Greener Tomorrow” 12.1%; ">
+                <div class="plsb-survey-head">
+                  <b>124</b>
+                  <span>lawn owners picked a favorite</span>
+                </div>
+                <ul class="plsb-segments">
+                  
+                  <li class="plsb-seg" style="--pct: 24.2; --d: 0">
+                    <span class="plsb-seg-label">“Quiet, Automatic, and Self-Charging Solar-Powered Smart Lawn Mower”</span>
+                    <span class="plsb-seg-track"><i class="plsb-seg-fill"></i></span>
+                    <b class="plsb-seg-pct">24.2%</b>
+                  </li>
+                  
+                  <li class="plsb-seg plsb-seg--accent" style="--pct: 24.2; --d: 1">
+                    <span class="plsb-seg-label">“The Reliable, Set-&amp;-Forget Automated Lawn Mower”</span>
+                    <span class="plsb-seg-track"><i class="plsb-seg-fill"></i></span>
+                    <b class="plsb-seg-pct">24.2%</b>
+                  </li>
+                  
+                  <li class="plsb-seg" style="--pct: 16.1; --d: 2">
+                    <span class="plsb-seg-label">“The Solar-Powered, Safe, &amp; Smart Robotic Lawn Mower”</span>
+                    <span class="plsb-seg-track"><i class="plsb-seg-fill"></i></span>
+                    <b class="plsb-seg-pct">16.1%</b>
+                  </li>
+                  
+                  <li class="plsb-seg" style="--pct: 12.1; --d: 3">
+                    <span class="plsb-seg-label">“Autonomous Mowing for a Greener Tomorrow”</span>
+                    <span class="plsb-seg-track"><i class="plsb-seg-fill"></i></span>
+                    <b class="plsb-seg-pct">12.1%</b>
+                  </li>
+                  
+                </ul>
+                
+              </div>
+            </div>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+            
+          </div>
+          
+          
+          
+          
+          
+          
+        </article>
+        
+        
+        
+        
+        <article class="plsb-panel plsb-panel--bg plsb-panel--bignum" style=" --bg-pos: 62% 50%;" data-dwell="11000" aria-roledescription="slide" aria-label="Safe around kids and pets">
+
+          
+
+
+          
+          
+          
+          <div class="plsb-bg" aria-hidden="true">
+            <img src="/assets/images/projects/hygreen-gomow-dog.webp" alt="" loading="lazy">
+            <div class="plsb-bg-scrim"></div>
+          </div>
+          
+          
+          
+          
+          
+
+          
+
+
+          
+
+          
+          
+          
+          
+          
+          
+          
+          <div class="plsb-body plsb-body--bignum">
+            <div class="plsb-copy">
+              
+              <h3>Safe around kids and pets</h3>
+              
+              
+              <p class="plsb-bignum" role="img" aria-label="A top feature for 48.4% of lawn owners.">
+                <span class="plsb-bignum-lead" aria-hidden="true">A top feature for</span>
+                <b class="plsb-bignum-v" aria-hidden="true">48.4%</b>
+                <span class="plsb-bignum-tail" aria-hidden="true">of lawn owners.</span>
+              </p>
+              
+              
+              <p>I was going to emphasize safety anyway. The survey shaped how early on the page, and <span class="tie">how strongly.</span></p>
+              
+              
+              
+              
+              
+
+              
+              
+            </div>
+
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+
+            
+
+            
+          </div>
+          
+          
+          
+          
+          
+          
+        </article>
+        
+        
+      </div>
+      <button type="button" class="plsb-arrow plsb-arrow--prev" aria-label="Previous slide" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+      </button>
+      <button type="button" class="plsb-arrow plsb-arrow--next" aria-label="Next slide" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+      </button>
+      <div class="plsb-nav" role="group" aria-label="Pre-launch story beats" hidden>
+        <div class="plsb-nav-pill">
+          
+          <button type="button" class="plsb-dot" aria-label="Before the launch — HYgreen GOMOW"></button>
+          
+          <button type="button" class="plsb-dot" aria-label="Which line sells a robot mower?"></button>
+          
+          <button type="button" class="plsb-dot" aria-label="Safe around kids and pets"></button>
+          
+        </div>
+        <button type="button" class="plsb-ctl" data-state="paused" aria-label="Play highlights" hidden>
+          <svg class="plsb-ctl-play" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>
+          <svg class="plsb-ctl-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6 V18 M15.5 6 V18"/></svg>
+        </button>
+      </div>
+      </div>
+      </div>
+      
+      
+
+
+      
+
+      <div class="container">
+
+        
+
+
+        
+
+
+        
+      </div>
+      
+      
+    </section>
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+    
+    <section id="campaign-walkthrough" class="campaign-walkthrough-section" data-wt-address="hygreentool.com" data-transit-taper="off" data-hud-label="Lead Generation Page">
+      <div class="campaign-walkthrough-runway">
+        <div class="campaign-walkthrough-sticky">
+          
+          <div class="container container--wide">
+            <div class="campaign-walkthrough-layout">
+
+              <div class="campaign-walkthrough-phone">
+                <div class="wt-phone">
+                  <div class="wt-phone-screen">
+                    <div class="wt-phone-scroll">
+                      <div class="igg-content">
+
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-hero">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 0.000%; --iv-y: 9.232%; --iv-w: 100.000%; --iv-h: 42.565%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-hero-poster.webp" aria-label="The page&#x27;s hero loop: GOMOW&#x27;s white and lime-green shell up close, then the mower crossing a front lawn while a family eats at a picnic table, a couple toasts in Adirondack chairs, and a boy plays soccer behind it.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-hero.mp4" type="video/mp4">
+      </video>
+      <div class="wt-ba wt-ba--tall wt-ba--grip-y" data-ba-stop="0" style="aspect-ratio: 2000 / 2643; --ba-x: 0; --ba-y: 0.6; --ba-w: 1; --ba-h: 0.385; --ba-from: 0.0096; --ba-old-ar: 0.5235; --ba-grip-y: 0.665" data-ba-label="The site before ours" data-ba-annotation="On HYgreen’s own site, a category headline sat over the film, with a tagline and a link to learn more under it.">
+  <div class="wt-ba-window">
+    
+    
+    <div class="wt-ba-old"><img class="wt-ba-img" src="/assets/images/projects/hygreen-gomow-walkthrough/before-2024-06-hero.webp" width="2000" height="1047" alt="The June 2024 hero, over a close view of GOMOW’s visor and white shell: The Future of Lawn Care, then GOMOW - Simplifying Your Life, One Mow at a Time, and a LEARN MORE button." data-alt-source="html" loading="lazy" decoding="async"></div>
+    <div class="wt-ba-rule">
+      <button type="button" class="wt-ba-grip" role="slider" data-tip="See before" aria-label="Compare with The site before ours" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+<img width="2000" height="2643" data-alt-source="html" data-callout-image="01-hero.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/01-hero.webp" alt="The HYgreen logo and a GET DISCOUNT button over a low, close view of GOMOW’s white and lime-green shell on a lawn at dusk, a Muse Design Awards badge in the corner. Below, on black: the GOMOW wordmark, then The Set &amp; Forget Mowing Revolution. Robot Lawn Mower with Solar-Powered Smart Navigation and Obstacle Avoidance. A GET DISCOUNT button.">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="1316" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/02-preorders.webp" alt="On a green ground: Hurry, Pre-Orders open Soon! Sign up now to access the launch-day deal of up to 23% OFF. A progress bar reads 70% Claimed." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--flush" data-focus="hyg-mapping">
+    <img width="2000" height="853" data-alt-source="html" data-callout-image="03-mapping.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/03-mapping.webp" alt="On dark green: Smart RTK. More Precise, Smarter Mapping. With smart RTK positioning technology, GOMOW ensures a perfectly manicured lawn with less effort than ever before." loading="lazy">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 3.000%; --iv-y: 1.913%; --iv-w: 94.000%; --iv-h: 84.039%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-ai-vision-poster.webp" aria-label="The page&#x27;s loop under the AI Vision tab: a golden retriever lies on a lawn as a red detection box and a green grid mark it, then the mower drives up beside the dog and rolls on behind it.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-ai-vision.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="2048" data-alt-source="html" data-callout-image="04-ai-vision.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/04-ai-vision.webp" alt="A tile tabbed AI Vision: a golden retriever lying on a lawn in front of a house, a red detection box around it and a green grid drawn over the grass. Caption: Smart Navigation and Obstacle Avoidance with Advanced AI-Driven Camera." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-safety">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 3.000%; --iv-y: 2.057%; --iv-w: 94.000%; --iv-h: 87.812%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-safety-poster.webp" aria-label="The page&#x27;s loop under the Safety Built In tab: a golden retriever lying on the grass gets up and trots off as the mower comes into frame, and the mower rolls on.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-safety.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="1960" data-alt-source="html" data-callout-image="05-safety.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/05-safety.webp" alt="A tile tabbed Safety Built In: a golden retriever lying on the grass while the mower’s nose enters the frame at the right. Caption: Stops for Pets &amp; Kids." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="2197" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/06-setup.webp" alt="A tile tabbed Breezy Setup: the mower on a lawn in a park, the picnic tables and a tree trunk beyond it shaded red as areas to skip. Caption: Configure Multiple Mowing Zones &amp; No-Go Zones." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-recharge">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 3.000%; --iv-y: 14.955%; --iv-w: 94.000%; --iv-h: 36.931%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-recharge-poster.webp" aria-label="The page&#x27;s loop: the mower crosses a wide lawn in front of a house, then backs into its charging base by a yellow fence, where a battery icon fills and reads Charging Complete.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-recharge.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="3426" data-alt-source="html" data-callout-image="07-recharge.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/07-recharge.webp" alt="Recharge Quickly, Operate Longer, over a tile of the mower on the grass, facing the camera. When power is low, GOMOW automatically navigates to its charging station, saving you the chore. Below, the mower nosing into its charging base beside a glowing lightning icon." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 0.000%; --iv-y: 0.008%; --iv-w: 100.000%; --iv-h: 47.811%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-rtk-poster.webp" aria-label="The page&#x27;s loop under Precise &amp; Efficient: lines from a satellite track the mower across a front lawn and meet an antenna on a pole beside a blue house.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-rtk.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="2353" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/08-rtk.webp" alt="A satellite beams lines down to the mower on a front lawn and to an antenna on a pole beside a blue house. Precise &amp; Efficient. RTK Positioning Technology. Precision Yard Mapping. GOMOW harnesses advanced GPS signals to deliver exceptionally precise positioning. This ensures centimeter-level accuracy, seamlessly adapting to the unique contours and obstacles of your lawn. Satellite global positioning service is built in at no additional cost, free forever." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-acre">
+    <img width="2000" height="2205" data-alt-source="html" data-callout-image="09-acre.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/09-acre.webp" alt="Two panels: Cut Height, a drawing of grass marked 1″ and 2.5″, and 16,000 ft² of Total Coverage over an aerial view of a lawn. Mows Up To ⅓ Acre. Designed for lawns of all sizes, GOMOW efficiently covers up to 16,000 square feet with its extended battery life and smart navigation— equivalent to maintaining 3 basketball courts effortlessly." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-solar">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 0.000%; --iv-y: 0.000%; --iv-w: 100.000%; --iv-h: 26.914%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-station-poster.webp" aria-label="The page&#x27;s loop under Simple &amp; Sustainable: the antenna station&#x27;s solar panel tilts toward the sun on its pole in front of a hedge.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-station.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="4180" data-alt-source="html" data-callout-image="10-solar.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/10-solar.webp" alt="The antenna station’s white head on a pole in front of a hedge. Simple &amp; Sustainable. GNSS Antenna Station. Solar Self-Charging. A drawing of the station on its stand, its solar panel tilted, beside two notes: Manually adjust panels for optimal charging. Install freely at ideal locations to avoid signal interference. Then: Let GOMOW and the sun do the work, so you can focus on your busy life." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="3180" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/11-features.webp" alt="Eight icons, each over a label: Automatic Mowing, Smart Navigation, Solar-Powered GNSS Antenna Station, 3-Hour Battery Life, Safety &amp; Rain Sensors, Wireless Self Charging, Whisper-Quiet Mowing, Adjustable Cutting Height (1” - 2.5”)." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="960" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/12-waitlist.webp" alt="On a green ground: Join Waitlist &amp; Get Important Launch Updates." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-app">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 0.000%; --iv-y: 21.431%; --iv-w: 100.000%; --iv-h: 41.193%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-zones-poster.webp" aria-label="The page&#x27;s loop, seen from above: the mower traces a dashed path around a garden bed, then glowing lines outline the yard&#x27;s zones and a no-go area by the house, the app&#x27;s phone screen rising into the bottom of the frame.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-zones.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="3417" data-alt-source="html" data-callout-image="13-app-zones.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/13-app-zones.webp" alt="Mow and Go Intuitively with GOMOW App, over an aerial view of the mower tracing a dashed path around a garden bed, and a phone screen showing the yard mapped as two colored zones. Multi-zone management. Effortlessly plan and manage multiple cutting zones within the reception area using the HYgreen GOMOW app." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-nogo">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 0.000%; --iv-y: 5.722%; --iv-w: 100.000%; --iv-h: 65.651%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-nogo-poster.webp" aria-label="The page&#x27;s loop: the mower nears a lamp post, turns away along a red boundary, and works the grass beside a pond.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-nogo.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="2144" data-alt-source="html" data-callout-image="14-app-nogo.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/14-app-nogo.webp" alt="The mower turning away from a lamp post on the grass. No-go zone management. When you establish no-go zones for areas that do not require mowing, GOMOW will strictly avoid those designated areas." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="2724" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/15-app-bridging.webp" alt="The mower crossing a gravel path on a gray strip toward a wooden gate, above a phone screen that joins two mapped zones with a path and reads Create way successfully. Bridging. Connect the different cutting zones with the bridging feature." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="2334" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/16-app-schedules.webp" alt="A phone showing a List of Schedule with mowing times by day, beside the mower climbing a grassy slope in front of a blue house. Set up mowing schedules. GOMOW simplifies lawn care with advanced scheduling, precision mowing, and intuitive controls for effortless maintenance." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="3940" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/17-reviews.webp" alt="Happy Lawns, Happy Days. Join the Future of Lawn Care. Three reviews, each under a headline in green and signed beside a small portrait: “The GOMOW has been a game changer for my lawn care routine.” “My yard is always perfectly mowed, thanks to the advanced RTK system and the user-friendly GOMOW app. It’s amazing how it covers every inch without missing a spot. Definitely a worthwhile investment for anyone with a big lawn!” – James. “It gives me more time to enjoy my garden rather than working in it.” “Since I started using the modern technology, the GOMOW, it's been amazing. It's super light, quiet, and produces less carbon pollution. I'm really happy with it!” – Edie. “It keeps my lawn perfectly trimmed, and it's so quiet and environmentally friendly.” “Plus, the solar charging feature is amazing; it helps reduce my carbon footprint and super community friendly. I highly recommend it to anyone looking for an easy, green lawn care solution!” – Jasmine." loading="lazy">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 3.000%; --iv-y: 9.635%; --iv-w: 94.000%; --iv-h: 57.485%" muted loop playsinline preload="metadata" poster="/assets/images/projects/hygreen-gomow-walkthrough/loop-weather-poster.webp" aria-label="The page&#x27;s loop: the mower crosses a wide lawn in front of a house, then backs into its charging base by a yellow fence, where a battery icon fills and reads Charging Complete.">
+        <source src="/assets/images/projects/hygreen-gomow-walkthrough/loop-weather.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="2201" data-alt-source="html" src="/assets/images/projects/hygreen-gomow-walkthrough/18-weather.webp" alt="A tile of the mower on the grass, facing the camera. Adapt To Weather, Instantly. GOMOW features rain sensors that automatically detect rain, pause work, and resume once the rain stops." loading="lazy">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="hyg-gas">
+    <img width="2000" height="2540" data-alt-source="html" data-callout-image="19-electric.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/19-electric.webp" alt="A man reads a magazine on a picnic blanket while the mower works the lawn beside him, a sound-wave-and-ear icon in the corner. Electric Runs Quieter Than Gas. Powered by advanced, rechargeable, and long-lasting lithium-ion (21700) batteries, GOMOW significantly reduces emissions and minimizes the need for frequent manual recharging. Enjoy a tidy lawn with whisper-quiet mowing, and a smaller carbon footprint." loading="lazy">
+  </div>
+
+  <div class="igg-block" data-focus="hyg-close">
+    <img width="2000" height="4086" data-alt-source="html" data-callout-image="20-close.webp" src="/assets/images/projects/hygreen-gomow-walkthrough/20-close.webp" alt="The mower in profile on tall grass in front of a white house, fading to black under the HYgreen logo, the GOMOW wordmark, and Grow Better, Mow Greener. Below, a close view of the mower’s smoked visor and the HYgreen name on its lid." loading="lazy">
+  </div>
+
+</div>
+
+                    </div>
+                    <svg class="walkthrough-spot-svg" viewBox="0 0 492 1016" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+                      <defs>
+                        <filter id="wt-spot-goo-0" filterUnits="userSpaceOnUse" x="-50" y="-50" width="592" height="1116">
+                          <feGaussianBlur in="SourceGraphic" stdDeviation="0.1" result="blur"/>
+                          <feColorMatrix in="blur" mode="matrix"
+                            values="1 0 0 0 0
+                                    0 1 0 0 0
+                                    0 0 1 0 0
+                                    0 0 0 24 -10" result="goo"/>
+                        </filter>
+                        <mask id="wt-spot-mask-0" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-50" y="-50" width="592" height="1116">
+                          <rect x="-50" y="-50" width="592" height="1116" fill="white"/>
+                          <g filter="url(#wt-spot-goo-0)">
+                            <rect class="wt-spot-blob wt-spot-blob--trail" fill="black" rx="8" ry="8"/>
+                            <line class="wt-spot-blob wt-spot-blob--bridge" stroke="black" stroke-width="0" stroke-linecap="round" x1="0" y1="0" x2="0" y2="0"/>
+                            <rect class="wt-spot-blob wt-spot-blob--lead"  fill="black" rx="8" ry="8"/>
+                          </g>
+                        </mask>
+                      </defs>
+                      <rect class="wt-spot-overlay" x="0" y="0" width="492" height="1016"
+                            fill="rgba(26,26,46,0.55)" mask="url(#wt-spot-mask-0)"/>
+                    </svg>
+                  </div>
+                  
+                  <svg class="wt-phone-bezel" viewBox="0 0 520 1044" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <mask id="wt-screen-cutout-0">
+                        <rect x="0" y="0" width="520" height="1044" fill="white"/>
+                        <rect x="14" y="14" width="492" height="1016" rx="28" ry="28" fill="black"/>
+                      </mask>
+                    </defs>
+                    <rect x="2" y="2" width="516" height="1040" rx="52" ry="52" fill="#1a1a1a" mask="url(#wt-screen-cutout-0)"/>
+                    <rect x="217" y="24" width="86" height="28" rx="14" ry="14" fill="#000"/>
+                    <rect x="516" y="250" width="6" height="52" rx="2" fill="#1a1a1a"/>
+                    <rect x="-2" y="190" width="6" height="40" rx="2" fill="#1a1a1a"/>
+                    <rect x="-2" y="250" width="6" height="70" rx="2" fill="#1a1a1a"/>
+                  </svg>
+                  
+                </div>
+              </div>
+
+              <div class="campaign-walkthrough-annotations">
+                <div class="walkthrough-heading">
+                  <h2 class="walkthrough-heading-title">Lead Generation Page</h2>
+                  <p class="walkthrough-heading-subtitle">What I wrote and why.</p>
+                </div>
+                <div class="walkthrough-annotation-slot">
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-hero" data-pop-out="true" data-park-m="region" data-region-y="0.092" data-region-h="0.9">
+                    <span class="walkthrough-annotation-label">Promise First</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-hero-copy">The headline promises the result and nothing else. I left the machine to the subhead: what GOMOW is, and how it finds its way around <span class="tie">a yard.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-hero-copy" data-anchor-image="01-hero.webp" data-anchor-x="0.0288" data-anchor-y="0.6066" data-anchor-w="0.9424" data-anchor-h="0.3634" data-anchor-type="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-mapping" data-callout-zoom="true" data-pop-out="true" data-region-y="0.08" data-region-h="0.92">
+                    <span class="walkthrough-annotation-label">Undefined, for Now</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-mapping-copy">I save RTK’s definition for further down the page. Up here the term alone carries the authority of engineering, and readers take away that the AI has a perfect map of <span class="tie">the lawn.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-mapping-copy" data-anchor-image="03-mapping.webp" data-anchor-x="0.03" data-anchor-y="0.3458" data-anchor-w="0.94" data-anchor-h="0.6096" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-mapping-copy" data-anchor-image="03-mapping.webp" data-anchor-x="0.1945" data-anchor-y="0.7691" data-anchor-w="0.362" data-anchor-h="0.0527" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-mapping-ai">AI was exploding at the time, so it signaled a mower of <span class="tie">the 2020s.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-mapping-ai" data-anchor-image="04-ai-vision.webp" data-anchor-x="0.03" data-anchor-y="0.027" data-anchor-w="0.94" data-anchor-h="0.945" data-anchor-type="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-safety" data-pop-out="true" data-region-y="0" data-region-h="1" data-region-x="0.1" data-region-w="0.835">
+                    <span class="walkthrough-annotation-label">Who It Stops For</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-safety-copy">Obstacle avoidance is the feature. I named the two obstacles a parent or pet owner thinks of first when a mower runs on <span class="tie">its own.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-safety-copy" data-anchor-image="05-safety.webp" data-anchor-x="0.3463" data-anchor-y="0.9273" data-anchor-w="0.3075" data-anchor-h="0.0592" data-anchor-type="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-recharge" data-pop-out="true" data-region-y="0.5" data-region-h="0.46">
+                    <span class="walkthrough-annotation-label">One Less Chore</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-recharge-copy">Products like this can hide extra tasks you have to fit into your life. I spelled out that charging isn’t one <span class="tie">of them.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-recharge-copy" data-anchor-image="07-recharge.webp" data-anchor-x="0.03" data-anchor-y="0.5385" data-anchor-w="0.94" data-anchor-h="0.0569" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-recharge-copy" data-anchor-image="07-recharge.webp" data-anchor-x="0.4105" data-anchor-y="0.5718" data-anchor-w="0.2745" data-anchor-h="0.0166" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-acre" data-pop-out="true" data-region-y="0.63" data-region-h="0.3">
+                    <span class="walkthrough-annotation-label">A Size You Can Picture</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-acre-copy">Few owners know their lawn in square feet, so I gave the coverage figure a <span class="tie">familiar unit.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-acre-copy" data-anchor-image="09-acre.webp" data-anchor-x="0.028" data-anchor-y="0.6698" data-anchor-w="0.944" data-anchor-h="0.2268" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-acre-copy" data-anchor-image="09-acre.webp" data-anchor-x="0.4842" data-anchor-y="0.8595" data-anchor-w="0.2502" data-anchor-h="0.0188" data-anchor-underline="true" data-anchor-in-x="0.0382" data-anchor-in-y="0.7714" data-anchor-in-w="0.9236" data-anchor-in-h="0.1179" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-solar" data-pop-out="true" data-region-y="0.4794" data-region-h="0.499">
+                    <span class="walkthrough-annotation-label">The Sun Clocks In</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-solar-copy">The station section is spec after spec. I closed it on the owner’s time, in a line of <span class="tie">its own.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-solar-copy" data-anchor-image="10-solar.webp" data-anchor-x="0.058" data-anchor-y="0.8517" data-anchor-w="0.8839" data-anchor-h="0.0881" data-anchor-type="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-app" data-pop-out="true" data-region-y="0" data-region-h="0.3">
+                    <span class="walkthrough-annotation-label">Flipping the Name</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-app-copy">I opened the app section on the product’s name with its halves swapped. In that order it says what the app is for: set the mower going <span class="tie">and leave.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-app-copy" data-anchor-image="13-app-zones.webp" data-anchor-x="0.114" data-anchor-y="0.0536" data-anchor-w="0.773" data-anchor-h="0.1324" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-app-copy" data-anchor-image="13-app-zones.webp" data-anchor-x="0.127" data-anchor-y="0.0749" data-anchor-w="0.3111" data-anchor-h="0.0246" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-nogo" data-pop-out="true" data-region-y="0.04" data-region-h="0.96">
+                    <span class="walkthrough-annotation-label">Where It Won’t Go</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-nogo-copy">People might not buy a mower they think will cut where they don’t want it to. I answered that worry in <span class="tie">absolute terms.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-nogo-copy" data-anchor-image="14-app-nogo.webp" data-anchor-x="0.0695" data-anchor-y="0.7565" data-anchor-w="0.86" data-anchor-h="0.2029" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-nogo-copy" data-anchor-image="14-app-nogo.webp" data-anchor-x="0.4005" data-anchor-y="0.9137" data-anchor-w="0.1625" data-anchor-h="0.0215" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-gas" data-pop-out="true" data-region-y="0.55" data-region-h="0.4">
+                    <span class="walkthrough-annotation-label">Against the Gas Mower</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-gas-copy">Gas mowers were the most common answer when the survey asked lawn owners how they mow.
+So the heading measures GOMOW against that machine, on the difference you <span class="tie">hear first.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-gas-copy" data-anchor-image="19-electric.webp" data-anchor-x="0.0718" data-anchor-y="0.5856" data-anchor-w="0.7083" data-anchor-h="0.1263" data-anchor-type="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="hyg-close" data-pop-out="true" data-region-y="0.5" data-region-h="0.3">
+                    <span class="walkthrough-annotation-label">Closing on a Rhyme</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="hyg-close-copy">I rhymed the first word of each half, “Grow” and “Mow.” One promises the lawn, the other the cleaner way of <span class="tie">mowing it.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-close-copy" data-anchor-image="20-close.webp" data-anchor-x="0.052" data-anchor-y="0.612" data-anchor-w="0.896" data-anchor-h="0.12" data-anchor-type="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-close-copy" data-anchor-image="20-close.webp" data-anchor-x="0.1155" data-anchor-y="0.6236" data-anchor-w="0.239" data-anchor-h="0.0335" data-anchor-underline="true" hidden></span>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="hyg-close-copy" data-anchor-image="20-close.webp" data-anchor-x="0.688" data-anchor-y="0.6236" data-anchor-w="0.1985" data-anchor-h="0.0335" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                </div>
+                
+                
+                <div class="walkthrough-progress" role="group" aria-label="Walkthrough controls">
+                  <div class="walkthrough-progress-rail">
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="0" type="button" aria-label="Go to Promise First" title="Promise First"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="1" type="button" aria-label="Go to Undefined, for Now" title="Undefined, for Now"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="2" type="button" aria-label="Go to Who It Stops For" title="Who It Stops For"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="3" type="button" aria-label="Go to One Less Chore" title="One Less Chore"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="4" type="button" aria-label="Go to A Size You Can Picture" title="A Size You Can Picture"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="5" type="button" aria-label="Go to The Sun Clocks In" title="The Sun Clocks In"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="6" type="button" aria-label="Go to Flipping the Name" title="Flipping the Name"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="7" type="button" aria-label="Go to Where It Won’t Go" title="Where It Won’t Go"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="8" type="button" aria-label="Go to Against the Gas Mower" title="Against the Gas Mower"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="9" type="button" aria-label="Go to Closing on a Rhyme" title="Closing on a Rhyme"></button>
+                    
+                  </div>
+                  <div class="wt-ctl-row">
+                    <button class="walkthrough-progress-nav" data-progress-nav="prev" type="button" aria-label="Previous stop" title="Previous stop">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+                    </button>
+                    <button class="wt-ctl-count" type="button" aria-expanded="false" title="All stops">
+                      <span class="wt-ctl-count-text">10 stops</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-up"/></svg>
+                    </button>
+                    <button class="walkthrough-progress-nav" data-progress-nav="next" type="button" aria-label="Next stop" title="Next stop">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+                    </button>
+                    <span class="wt-ctl-gap"></span>
+                    <button class="wt-ctl-btn wt-ctl-restart" type="button" title="Restart the walkthrough">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4v6h6M3.51 15a9 9 0 1 0 2.13-9.36L1 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <span class="wt-ctl-label">Restart</span>
+                    </button>
+                    <button class="wt-ctl-btn wt-ctl-skip" type="button" title="Skip the walkthrough">
+                      Skip
+                      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10M3.5 8.5L8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                  </div>
+                  <ol class="wt-chapters" hidden>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="0" type="button">Promise First</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="1" type="button">Undefined, for Now</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="2" type="button">Who It Stops For</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="3" type="button">One Less Chore</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="4" type="button">A Size You Can Picture</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="5" type="button">The Sun Clocks In</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="6" type="button">Flipping the Name</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="7" type="button">Where It Won’t Go</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="8" type="button">Against the Gas Mower</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="9" type="button">Closing on a Rhyme</button></li>
+                    
+                  </ol>
+                </div>
+                
+              </div>
+
+              <svg class="walkthrough-lines" aria-hidden="true"></svg>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    
+
+
+    
+    
+
+
+
+
+
+
+    
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+
+
+    
+
+
+    
+
+
+    
+
+    
+    <section class="project-pagination" data-hud-label="Up Next" aria-label="Project pagination">
+      <div class="container">
+        
+        <div class="pagination-grid">
+          <a class="pagination-card pagination-card--prev" href="/projects/blipone/" rel="prev">
+            <span class="pagination-direction" aria-hidden="true">&larr;</span>
+            <div class="pagination-meta">
+              <span class="pagination-label">Previous</span>
+              <span class="pagination-title">blipOne</span>
+              <span class="pagination-client">Blip Energy</span>
+            </div>
+            
+            <div class="pagination-thumb">
+              <img src="/assets/images/projects/blipone-hero.webp" alt="" style="--img-tone: #66636e" loading="lazy">
+            </div>
+            
+          </a>
+          <a class="pagination-card pagination-card--next" href="/projects/turbospezial/" rel="next">
+            <span class="pagination-direction" aria-hidden="true">&rarr;</span>
+            <div class="pagination-meta">
+              <span class="pagination-label">Next</span>
+              <span class="pagination-title">EINS Electric BMX Cruiser</span>
+              
+            </div>
+            
+            <div class="pagination-thumb">
+              <img src="/assets/images/projects/turbospezial-hero.webp" alt="" loading="lazy">
+            </div>
+            
+          </a>
+        </div>
+      </div>
+    </section>
+    
+
+
+    
+
+  </main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-contact">
+      <p class="section-label footer-eyebrow">Contact</p>
+      <svg class="footer-mark" viewBox="0 0 304 288" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="footer-mark-gradient" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#B2DFDB"/>
+            <stop offset=".55" stop-color="#5DBDB4"/>
+            <stop offset="1" stop-color="#26A69A"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#footer-mark-gradient)" stroke-width="40">
+          <path d="M108,0V224A44,44 0 0 1 20,224" pathLength="1"/>
+          <path d="M218,0V288" pathLength="1"/>
+          <path d="M128,132H198" pathLength="1"/>
+          <path d="M238,20A46,46 0 0 1 238,112" pathLength="1"/>
+        </g>
+      </svg>
+      <nav class="footer-links" aria-label="Contact">
+        <a href="mailto:hello@jakobpicciotto.com" class="footer-link footer-link--email">hello@jakobpicciotto.com</a>
+        <a href="https://www.linkedin.com/in/jakob-picciotto/" class="footer-link" target="_blank" rel="noopener">linkedin.com/in/jakob-picciotto</a>
+      </nav>
+      <p class="footer-location">Seattle, WA</p>
+    </div>
+    <p class="footer-text">&copy; 2026 Jakob Picciotto</p>
+  </div>
+</footer>
+<script src="/assets/js/footer-monogram.js" defer></script>
+
+
+  
+  <script src="/assets/js/project-hud.js" defer></script>
+  <script src="/assets/js/motion/viewport.js" defer></script>
+  <script src="/assets/js/walkthrough-shared.js" defer></script>
+  <script src="/assets/js/walkthrough-geometry.js" defer></script>
+  <script src="/assets/js/motion/callout-graph.js" defer></script>
+  <script src="/assets/js/motion/spotlight-pinned.js" defer></script>
+  <script src="/assets/js/motion/connector-lines.js" defer></script>
+  <script src="/assets/js/motion/keyboard-nav-pinned.js" defer></script>
+  <script src="/assets/js/motion/lens-copy.js" defer></script>
+  <script src="/assets/js/motion/popout-pinned.js" defer></script>
+  <script src="/assets/js/motion/spotlight-synced.js" defer></script>
+  <script src="/assets/js/motion/lens-synced.js" defer></script>
+  <script src="/assets/js/motion/keyboard-nav-synced.js" defer></script>
+  <script src="/assets/js/motion/walkthrough-interleaved.js" defer></script>
+  <script src="/assets/js/motion/elastic-dwell.js" defer></script>
+  <script src="/assets/js/motion/storyboard-catch.js" defer></script>
+  <script src="/assets/js/walkthrough-pinned.js" defer></script>
+  <script src="/assets/js/walkthrough-mobile.js" defer></script>
+  <script src="/assets/js/walkthrough-static.js" defer></script>
+  <script src="/assets/js/walkthrough-embers.js" defer></script>
+  <script src="/assets/js/walkthrough-carousel.js" defer></script>
+  <script src="/assets/js/walkthrough-before-after.js" defer></script>
+  <script src="/assets/js/document-reader.js" defer></script>
+  <script src="/assets/js/attribution-typewriter.js" defer></script>
+  <script src="/assets/js/motion/key-results-entrance-scrubbed.js" defer></script>
+  <script src="/assets/js/motion/key-results-entrance-native.js" defer></script>
+  <script src="/assets/js/motion/key-results.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/storyboard.js" defer></script>
+  <script src="/assets/js/motion/storyboard-linger.js" defer></script>
+  <script src="/assets/js/storyboard-fit.js" defer></script>
+  <script src="/assets/js/funnel-cohort.js" defer></script>
+  <script src="/assets/js/related-filter.js" defer></script>
+  <script src="/assets/js/focal-crop.js" defer></script>
+  <script src="/assets/js/strategy-section.js" defer></script>
+  <script src="/assets/js/adaptive-glass.js" defer></script>
+  <script src="/assets/js/hero-odometer.js" defer></script>
+  <script src="/assets/js/hero-chips.js" defer></script>
+  <script src="/assets/js/walkthrough-controls.js" defer></script>
+  <script src="/assets/js/media-warm.js" defer></script>
+
+
+
+  <script src="/assets/js/hero-handoff.js" defer></script>
+
+
+  <script src="/assets/js/glass/core.js" defer></script>
+
+
+  <script src="/assets/js/glass/panes.js" defer></script>
+  <script src="/assets/js/glass/looks.js" defer></script>
+  <script src="/assets/js/storyboard-glass.js" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="/assets/js/glass/loupe.js" data-loupe="grow plain deep" defer></script>
+
+
+</body>
+</html>

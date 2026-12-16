@@ -1,0 +1,1571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+
+  document.documentElement.classList.add('js');
+  if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js-motion');
+  }
+</script>
+<title>WOWCube Entertainment System: Landing Page | Jakob Picciotto</title>
+<meta name="description" content="Wrote the landing, games, campaign, and product pages for a 24-screen handheld console.">
+
+<meta name="robots" content="noindex, nofollow">
+
+<link rel="canonical" href="https://work.jakobpicciotto.com/projects/wowcube/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jakob Picciotto">
+<meta property="og:title" content="WOWCube Entertainment System: Landing Page | Jakob Picciotto">
+<meta property="og:description" content="Wrote the landing, games, campaign, and product pages for a 24-screen handheld console.">
+<meta property="og:url" content="https://work.jakobpicciotto.com/projects/wowcube/">
+<meta property="og:image" content="https://work.jakobpicciotto.com/assets/images/projects/wowcube-hero.webp">
+
+<meta property="og:image:width" content="695">
+<meta property="og:image:height" content="460">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WOWCube Entertainment System: Landing Page | Jakob Picciotto">
+<meta name="twitter:description" content="Wrote the landing, games, campaign, and product pages for a 24-screen handheld console.">
+<meta name="twitter:image" content="https://work.jakobpicciotto.com/assets/images/projects/wowcube-hero.webp">
+
+<script src="/assets/debug/browser.js"></script>
+<link rel="preload" href="/assets/fonts/Raleway-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/SourceSans3-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/images/logos/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/style.css">
+
+
+
+
+
+</head>
+<body class="project-page">
+  
+  <script>
+    var _qs = new URLSearchParams(location.search);
+    var layout = _qs.get('layout');
+    if (/^(static|synced|interleaved)$/.test(layout || '')) document.body.classList.add('layout-' + layout);
+</script>
+  <header class="site-header">
+  <div class="header-container">
+    <a href="/" class="site-logo" aria-label="Jakob Picciotto">
+      <svg class="site-logo-img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1938.35 289.61" aria-hidden="true">
+        <defs>
+          <linearGradient id="logo-gradient-light" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#4DB6AC"/>
+            <stop offset=".55" stop-color="#199488"/>
+            <stop offset="1" stop-color="#00796B"/>
+          </linearGradient>
+          <linearGradient id="logo-gradient-dark" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#B2DFDB"/>
+            <stop offset=".55" stop-color="#5DBDB4"/>
+            <stop offset="1" stop-color="#26A69A"/>
+          </linearGradient>
+        </defs>
+        <g>
+          <path class="logo-monogram logo-monogram-light" fill="url(#logo-gradient-light)" fill-rule="evenodd" d="M88,0H128V224H88ZM198,0H238V288H198ZM128,112H198V152H128ZM238,0A66,66 0 0 1 238,132L238,92A26,26 0 0 0 238,40ZM128,224A64,64 0 0 1 0,224L40,224A24,24 0 0 0 88,224Z"/>
+          <path class="logo-monogram logo-monogram-dark" fill="url(#logo-gradient-dark)" fill-rule="evenodd" d="M88,0H128V224H88ZM198,0H238V288H198ZM128,112H198V152H128ZM238,0A66,66 0 0 1 238,132L238,92A26,26 0 0 0 238,40ZM128,224A64,64 0 0 1 0,224L40,224A24,24 0 0 0 88,224Z"/>
+          <g class="logo-text" fill="currentColor">
+            <path d="M482.89,211.42c-4.06,0-7.91-.62-11.54-1.84-3.63-1.23-6.89-3.13-9.78-5.69l9.3-14.59c1.18,1.17,2.62,2.06,4.33,2.64,1.71.59,3.42.88,5.13.88,2.78,0,5.18-.99,7.21-2.97,2.03-1.98,3.05-4.52,3.05-7.61v-86.24h21.48v84.64c0,4.49-.75,8.63-2.24,12.42-1.5,3.79-3.55,7.05-6.17,9.78-2.62,2.72-5.72,4.83-9.3,6.33-3.58,1.5-7.4,2.24-11.46,2.24ZM490.58,84.3v-21.32h21.48v21.32h-21.48Z"/>
+            <path d="M554.54,181.6c-4.06,0-7.85-.67-11.38-2-3.53-1.33-6.57-3.21-9.14-5.61-2.56-2.4-4.57-5.21-6.01-8.42-1.44-3.21-2.16-6.73-2.16-10.58s.88-7.61,2.65-10.98,4.22-6.22,7.37-8.58c3.15-2.35,6.92-4.19,11.3-5.53,4.38-1.33,9.19-2,14.43-2,3.74,0,7.4.32,10.98.96,3.58.64,6.76,1.55,9.54,2.73v-4.81c0-5.56-1.58-9.83-4.73-12.82-3.15-2.99-7.83-4.49-14.03-4.49-4.49,0-8.87.8-13.14,2.4-4.28,1.6-8.66,3.96-13.14,7.05l-6.57-13.63c10.79-7.16,22.44-10.74,34.95-10.74s21.45,2.96,28.13,8.9c6.68,5.93,10.02,14.51,10.02,25.73v26.13c0,2.24.4,3.85,1.2,4.81.8.96,2.11,1.5,3.93,1.6v18.27c-3.63.75-6.79,1.12-9.46,1.12-4.06,0-7.19-.91-9.38-2.72-2.19-1.82-3.55-4.22-4.09-7.21l-.48-4.65c-3.74,4.92-8.28,8.66-13.63,11.22-5.35,2.56-11.06,3.85-17.15,3.85ZM560.63,165.89c3.63,0,7.08-.64,10.34-1.92,3.26-1.28,5.8-2.99,7.61-5.13,2.35-1.82,3.53-3.85,3.53-6.09v-9.62c-2.56-.96-5.35-1.74-8.34-2.32-2.99-.59-5.88-.88-8.66-.88-5.56,0-10.1,1.26-13.63,3.77-3.53,2.51-5.29,5.69-5.29,9.54,0,3.63,1.39,6.65,4.17,9.06,2.78,2.4,6.2,3.61,10.26,3.61Z"/>
+            <path d="M681.01,180l-24.37-36.39-11.54,11.38v25.01h-21.48V62.98h21.48v71.01l33.66-37.83h22.92l-31.26,35.59,33.5,48.25h-22.92Z"/>
+            <path d="M747.53,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM725.57,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,4.99-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M853.65,181.6c-6.41,0-12.13-1.44-17.15-4.33-5.02-2.88-8.98-6.84-11.86-11.86v14.59h-18.75V62.98h21.48v47.77c2.99-5.13,6.92-9.11,11.78-11.94,4.86-2.83,10.55-4.25,17.07-4.25,5.45,0,10.42,1.18,14.91,3.53,4.49,2.35,8.36,5.5,11.62,9.46,3.26,3.96,5.77,8.6,7.53,13.95,1.76,5.35,2.65,10.96,2.65,16.83s-.99,11.76-2.97,16.99c-1.98,5.24-4.73,9.81-8.26,13.71-3.53,3.9-7.69,6.97-12.5,9.22s-9.99,3.37-15.55,3.37ZM847.72,163.33c3.42,0,6.57-.67,9.46-2,2.89-1.33,5.34-3.13,7.37-5.37,2.03-2.24,3.61-4.86,4.73-7.85,1.12-2.99,1.68-6.2,1.68-9.62s-.54-6.68-1.6-9.78c-1.07-3.1-2.59-5.82-4.57-8.18-1.98-2.35-4.3-4.22-6.97-5.61-2.67-1.39-5.61-2.08-8.82-2.08-4.81,0-9.11,1.58-12.9,4.73-3.79,3.15-6.71,7.03-8.74,11.62v20.04c.75,2.14,1.84,4.06,3.29,5.77,1.44,1.71,3.07,3.18,4.89,4.41,1.82,1.23,3.79,2.19,5.93,2.89,2.14.7,4.22,1.04,6.25,1.04Z"/>
+            <path d="M957.84,181.6c-6.63,0-12.4-1.47-17.31-4.41-4.92-2.94-8.76-6.92-11.54-11.94v48.89h-21.48v-118.14h18.75v14.43c3.1-4.91,7.11-8.79,12.02-11.62,4.91-2.83,10.58-4.25,16.99-4.25,5.66,0,10.9,1.15,15.71,3.45,4.81,2.3,8.95,5.4,12.42,9.3,3.47,3.9,6.2,8.5,8.18,13.79,1.98,5.29,2.97,10.88,2.97,16.75s-.91,11.81-2.73,17.15c-1.82,5.34-4.36,9.99-7.61,13.95-3.26,3.96-7.13,7.05-11.62,9.3-4.49,2.24-9.4,3.37-14.75,3.37ZM950.63,163.33c3.21,0,6.17-.69,8.9-2.08,2.73-1.39,5.05-3.26,6.97-5.61,1.92-2.35,3.42-5.08,4.49-8.18,1.07-3.1,1.6-6.3,1.6-9.62,0-3.53-.59-6.81-1.76-9.86-1.18-3.05-2.81-5.69-4.89-7.93s-4.54-4.01-7.37-5.29c-2.83-1.28-5.91-1.92-9.22-1.92-2.03,0-4.12.35-6.25,1.04-2.14.7-4.12,1.68-5.93,2.97-1.82,1.28-3.45,2.78-4.89,4.49-1.44,1.71-2.54,3.58-3.29,5.61v19.72c1.92,4.81,4.86,8.79,8.82,11.94,3.95,3.15,8.23,4.73,12.82,4.73Z"/>
+            <path d="M1009.13,84.3v-21.32h21.48v21.32h-21.48ZM1009.13,180v-84h21.48v84h-21.48Z"/>
+            <path d="M1044.71,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1134.32,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1230.02,84.3v-21.32h21.48v21.32h-21.48ZM1230.02,180v-84h21.48v84h-21.48Z"/>
+            <path d="M1309.68,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1287.72,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,5-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1417.23,175.67c-2.89,1.28-6.41,2.56-10.58,3.85-4.17,1.28-8.55,1.92-13.14,1.92-2.99,0-5.8-.38-8.42-1.12-2.62-.75-4.92-1.95-6.89-3.61-1.98-1.66-3.55-3.79-4.73-6.41-1.18-2.62-1.76-5.8-1.76-9.54v-48.25h-11.06v-16.51h11.06v-27.25h21.48v27.25h17.63v16.51h-17.63v41.04c0,2.99.77,5.1,2.32,6.33,1.55,1.23,3.45,1.84,5.69,1.84s4.43-.37,6.57-1.12c2.14-.75,3.85-1.39,5.13-1.92l4.33,16.99Z"/>
+            <path d="M1478.78,175.67c-2.89,1.28-6.41,2.56-10.58,3.85-4.17,1.28-8.55,1.92-13.14,1.92-2.99,0-5.8-.38-8.42-1.12-2.62-.75-4.92-1.95-6.89-3.61-1.98-1.66-3.55-3.79-4.73-6.41-1.18-2.62-1.76-5.8-1.76-9.54v-48.25h-11.06v-16.51h11.06v-27.25h21.48v27.25h17.63v16.51h-17.63v41.04c0,2.99.77,5.1,2.33,6.33,1.55,1.23,3.45,1.84,5.69,1.84s4.43-.37,6.57-1.12c2.14-.75,3.85-1.39,5.13-1.92l4.33,16.99Z"/>
+            <path d="M1526.71,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.39,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.33,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1504.75,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,4.99-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1584.58,180v-23.08h17.63v23.08h-17.63Z"/>
+            <path d="M1615.83,138c0-5.88,1.01-11.43,3.05-16.67,2.03-5.23,4.97-9.83,8.82-13.79,3.85-3.95,8.5-7.11,13.95-9.46,5.45-2.35,11.59-3.53,18.43-3.53,9.19,0,17.02,1.98,23.48,5.93,6.46,3.96,11.3,9.14,14.51,15.55l-21,6.41c-1.82-3.1-4.22-5.48-7.21-7.13-2.99-1.66-6.31-2.49-9.94-2.49-3.1,0-5.99.62-8.66,1.84-2.67,1.23-5,2.94-6.97,5.13-1.98,2.19-3.53,4.84-4.65,7.93-1.12,3.1-1.68,6.52-1.68,10.26s.59,7.16,1.76,10.26c1.17,3.1,2.75,5.77,4.73,8.01,1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.5,1.84,8.5,1.84,3.85,0,7.4-.96,10.66-2.89,3.26-1.92,5.53-4.27,6.81-7.05l21,6.41c-2.88,6.41-7.64,11.65-14.27,15.71-6.63,4.06-14.59,6.09-23.88,6.09-6.84,0-12.98-1.18-18.43-3.53s-10.1-5.53-13.95-9.54c-3.85-4.01-6.81-8.66-8.9-13.95s-3.13-10.82-3.13-16.59Z"/>
+            <path d="M1749.52,181.6c-6.84,0-12.98-1.18-18.43-3.53s-10.07-5.53-13.87-9.54c-3.79-4.01-6.71-8.63-8.74-13.87-2.03-5.24-3.05-10.74-3.05-16.51s1.01-11.43,3.05-16.67c2.03-5.23,4.94-9.86,8.74-13.87,3.79-4.01,8.42-7.19,13.87-9.54,5.45-2.35,11.59-3.53,18.43-3.53s12.96,1.18,18.35,3.53c5.4,2.35,9.99,5.53,13.79,9.54,3.79,4.01,6.71,8.63,8.74,13.87,2.03,5.24,3.05,10.8,3.05,16.67s-1.02,11.28-3.05,16.51c-2.03,5.24-4.92,9.86-8.66,13.87-3.74,4.01-8.34,7.19-13.79,9.54s-11.6,3.53-18.43,3.53ZM1727.56,138.16c0,3.74.56,7.13,1.68,10.18s2.67,5.69,4.65,7.93c1.98,2.24,4.3,3.98,6.97,5.21,2.67,1.23,5.56,1.84,8.66,1.84s5.98-.61,8.66-1.84c2.67-1.23,5-2.97,6.97-5.21,1.98-2.24,3.53-4.91,4.65-8.01,1.12-3.1,1.68-6.52,1.68-10.26s-.56-7-1.68-10.1c-1.12-3.1-2.67-5.77-4.65-8.01-1.98-2.24-4.3-3.98-6.97-5.21-2.67-1.23-5.56-1.84-8.66-1.84s-5.99.64-8.66,1.92c-2.67,1.28-5,3.05-6.97,5.29-1.98,2.24-3.53,4.92-4.65,8.01-1.12,3.1-1.68,6.47-1.68,10.1Z"/>
+            <path d="M1938.35,180h-21.48v-47.13c0-6.73-1.15-11.65-3.45-14.75-2.3-3.1-5.48-4.65-9.54-4.65-4.28,0-8.28,1.63-12.02,4.89-3.74,3.26-6.41,7.51-8.01,12.74v48.89h-21.48v-47.13c0-6.73-1.15-11.65-3.45-14.75-2.3-3.1-5.48-4.65-9.54-4.65s-8.15,1.6-11.94,4.81c-3.79,3.21-6.49,7.43-8.1,12.66v49.05h-21.48v-84h19.4v15.55c3.1-5.45,7.35-9.64,12.74-12.58,5.4-2.94,11.57-4.41,18.51-4.41s12.5,1.71,16.35,5.13c3.85,3.42,6.3,7.64,7.37,12.66,3.42-5.77,7.75-10.18,12.98-13.22,5.23-3.05,11.22-4.57,17.95-4.57,5.13,0,9.35.96,12.66,2.88,3.31,1.92,5.88,4.44,7.69,7.53,1.82,3.1,3.07,6.63,3.77,10.58.69,3.96,1.04,7.96,1.04,12.02v52.42Z"/>
+          </g>
+        </g>
+      </svg>
+    </a>
+    <svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+      <defs>
+        <filter id="glass-refract" x="0%" y="0%" width="100%" height="100%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="3" seed="5" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+    <svg class="icon-sprite" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M14.5 5.5 L8 12 L14.5 18.5"/></symbol>
+  <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9.5 5.5 L16 12 L9.5 18.5"/></symbol>
+  <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="M5.5 14.5 L12 8 L18.5 14.5"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="M5.5 9.5 L12 16 L18.5 9.5"/></symbol>
+  <symbol id="i-caret-down" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></symbol>
+  <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-inline" viewBox="0 0 18 12"><path d="M1 6h15m-4.5-4.5L16 6l-4.5 4.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol>
+  <symbol id="i-verified" viewBox="0 0 40 40"><path d="M19.998 3.094L14.638 0l-2.972 5.15H5.432v6.354L0 14.64 3.094 20 0 25.359l5.432 3.137v6.354h6.234L14.638 40l5.36-3.094L25.358 40l2.97-5.15h6.234v-6.354L40 25.359 36.905 20 40 14.641l-5.438-3.137V5.15h-6.234L25.359 0l-5.36 3.094z" fill="#1DA1F2"/><path d="M17.204 27.822l-6.626-6.428 2.744-2.664 3.882 3.764 8.272-8.018 2.744 2.664-11.016 10.682z" fill="#fff"/></symbol>
+  <symbol id="i-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-1.64 20.87v-7.34H7.7V12h2.66V9.69c0-2.63 1.57-4.09 3.97-4.09 1.15 0 2.35.2 2.35.2v2.59h-1.32c-1.3 0-1.71.81-1.71 1.64V12h2.91l-.47 3.03h-2.44v7.34A10.5 10.5 0 0 0 12 1.5z"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.35" cy="6.65" r="1.15" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M21 7.917v4.034a9.948 9.948 0 0 1-5-1.951v4.5a6.5 6.5 0 1 1-8-6.326v4.326a2.5 2.5 0 1 0 4 2v-11.5h4.083a6.005 6.005 0 0 0 4.917 4.917z"/></symbol>
+</svg>
+
+    <nav class="site-nav">
+      
+      <a href="/projects/" class="nav-link" data-nav="projects">Projects</a>
+      
+      
+    </nav>
+    <a href="#contact" class="nav-contact" data-nav="contact" aria-label="Contact">
+      <svg class="nav-contact-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <rect x="2.25" y="4.25" width="15.5" height="11.5" rx="2.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M3.5 6.5l6.5 4.6 6.5-4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="nav-contact-label">Contact</span>
+    </a>
+    <script>
+      (function() {
+        var path = location.pathname;
+        var active = path.startsWith('/projects') || path.startsWith('/craft') || path.startsWith('/industries') ? 'projects'
+                   : path.startsWith('/about') ? 'about'
+                   : null;
+        if (active) document.querySelector('[data-nav="' + active + '"]').classList.add('active');
+      })();
+</script>
+  </div>
+</header>
+<script src="/assets/js/header-glass.js" defer></script>
+<script src="/assets/js/nav-submenu.js" defer></script>
+<script src="/assets/js/chrome-tuck.js" defer></script>
+
+
+    <nav class="project-hud" aria-label="Project navigation">
+      <div class="container project-hud-inner">
+        
+        
+        <div class="hud-side">
+          
+          <a class="hud-prev" href="/projects/360ball/" aria-label="Prev 360ball">
+            <span class="hud-prev-arrow" aria-hidden="true">&larr;</span>
+            <span class="hud-prev-label">Prev</span>
+            <span class="hud-prev-title">360ball</span>
+          </a>
+          
+        </div>
+        <div class="hud-center">
+          <div class="hud-identity">
+            <span class="hud-title">WOWCube Entertainment System</span>
+            
+            
+          </div>
+          <span class="hud-section" aria-hidden="true"></span>
+        </div>
+        <div class="hud-actions">
+          
+          <a class="hud-next" href="/projects/source-timestrike/" aria-label="Next SOURCE &amp; TimeStrike">
+            <span class="hud-next-label">Next</span>
+            <span class="hud-next-title">SOURCE &amp; TimeStrike</span>
+            <span class="hud-next-arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          
+          <button class="hud-top" type="button" aria-label="Back to top">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.44" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-up"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+
+  <main class="main-content">
+    
+    
+    <section class="project-hero-section hero-scrolly hero-scrolly--scrim-boost" style="--hero-scrim-boost: 1.25; --hero-scrim-bottom: 2.4;">
+      <div class="scrolly-scene" data-scene="1">
+        <div class="scrolly-bg">
+          
+          <picture>
+            <source media="(max-width: 768px), (max-width: 1100px) and (orientation: portrait)" srcset="/assets/images/projects/wowcube-bg-mobile.webp" width="1080" height="1440">
+            <img id="glass-source-hero" src="/assets/images/projects/wowcube-bg-desktop.webp" alt="" width="2000" height="1324" fetchpriority="high" decoding="async" data-focal-y="0.55" style="--fc-fy: 0.55; --fc-iw-d: 2000; --fc-ih-d: 1324; --fc-iw-m: 1080; --fc-ih-m: 1440;">
+          </picture>
+          
+          <div class="scrolly-overlay"></div>
+        </div>
+      </div>
+
+      <div class="scrolly-content">
+
+        <div class="scrolly-step" data-step="hero">
+          <div class="container">
+            <h1 class="project-title">WOWCube Entertainment System</h1>
+
+            
+            
+            
+            <a href="#campaign-walkthrough" class="hero-campaign-link hero-campaign-link--centered hero-campaign-link--below-title hero-campaign-link--sample">
+              Skip to work sample ↓
+            </a>
+            
+            
+
+            <div class="hero-above-fold">
+              <div class="project-info-card">
+                <div class="hero-card-top">
+                  
+                  <div class="hero-role">
+                    <span class="info-card-label">My Role</span>
+                    <span class="hero-role-value">Senior Copywriter</span>
+                    
+                    <span class="hero-role-agency-credit">at
+                      <img src="/assets/images/logos/Rainfactory_logo.webp"
+                           alt="Rainfactory"
+                           width="450" height="98"
+                           
+                           class="hero-role-agency-logo">
+                    </span>
+                    
+                  </div>
+                  
+
+                  
+                  <div class="hero-client">
+                    <span class="info-card-label">Client</span>
+                    <div class="client-logos">
+                      <img src="/assets/images/logos/Wowcube_logo.webp"
+                           alt="WOWCube"
+                           width="800" height="230"
+                           
+                           class="client-logo">
+                      
+                    </div>
+                  </div>
+                  
+                </div>
+
+                
+                <p class="impact-summary">Wrote the landing, games, campaign, and product pages for a 24-screen <span class="tie">handheld console.</span></p>
+                
+
+                
+                <div class="hero-deliverables">
+                  <span class="info-card-label">Deliverables</span>
+                  <div class="info-card-deliverables">
+                    
+                    
+                    
+                    <a href="#campaign-walkthrough" class="deliverable-badge deliverable-badge--link">Landing Page</a>
+                    
+                    
+                    
+                    <span class="deliverable-badge">DTC Launch</span>
+                    
+                    
+
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="hero-metrics-floor">
+            <div class="container">
+              <div class="metrics-heading-group">
+                <h2 class="metrics-heading">Key Results</h2>
+                
+                
+                
+              </div>
+              <div class="metrics-grid">
+                
+                
+                
+                <div class="metric">
+                  <span class="metric-value">15%</span>
+                  <span class="metric-label">Landing page conversion</span>
+                </div>
+                
+                
+                
+              </div>
+              
+              <div class="scrolly-hero-image">
+                <img src="/assets/images/projects/wowcube-hero.webp" alt="WOWCube Entertainment System" width="695" height="460">
+              </div>
+              
+            </div>
+          </div>
+          
+        </div>
+
+        
+        <div class="scrolly-pin-spacer" aria-hidden="true"></div>
+        
+
+        
+
+        
+
+        <div class="scrolly-bottom-fade" aria-hidden="true"></div>
+      </div>
+
+    </section>
+
+    
+
+
+    
+
+    
+
+    
+
+    
+    <section id="pre-launch" class="prelaunch-section" data-hud-label="Approach">
+      
+      
+      
+
+
+      
+      
+      
+      <div class="plsb-runway" id="pre-launch-board">
+      <div class="plsb-stage" role="region" aria-roledescription="carousel" aria-label="Pre-launch story highlights">
+      
+      <div class="plsb plsb--xl" role="group" tabindex="0" aria-label="Pre-launch story beats">
+        
+        
+        
+        <article class="plsb-panel plsb-panel--media" data-dwell="8000" aria-roledescription="slide" aria-label="The product">
+
+          
+          <div class="plsb-canvas plsb-canvas--establish" style="">
+            
+            
+            <picture>
+              
+              
+              <img class="plsb-canvas-media" src="/assets/images/projects/wowcube-establish.webp"
+                   alt="A man in a pink shirt holds the WOWCube out toward the camera against an olive wall — a small black cube of eight modules, its screens lit with one continuous game board running across the faces." loading="lazy"
+                   width="1520" height="1120"
+                   style="--canvas-pos: 62% 45%;">
+            </picture>
+            
+            <div class="plsb-canvas-scrim plsb-canvas-scrim--establish" aria-hidden="true"></div>
+            
+            
+            <div class="prelaunch-heading prelaunch-heading--canvas">
+              
+              <h2 class="prelaunch-title">Finding the cube’s audience</h2>
+              
+              <p class="prelaunch-thesis">Kids, gamers, puzzle fans, and professionals could all want one. I wrote for kids and casual <span class="tie">arcade gamers.</span></p>
+              
+              
+              
+              
+
+              
+              <div class="plsb-delivered" style="--i: 1">
+                <b class="plsb-delivered-title">I delivered</b>
+                <ul aria-label="I delivered">
+                  
+                  <li><img src="/assets/images/projects/wowcube-icon-landing.webp" alt="" loading="lazy" width="448" height="448"><span>Landing, games, campaign, &amp; product pages</span></li>
+                  
+                </ul>
+              </div>
+              
+            </div>
+          </div>
+          
+
+
+          
+        </article>
+        
+        
+      </div>
+      <button type="button" class="plsb-arrow plsb-arrow--prev" aria-label="Previous slide" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+      </button>
+      <button type="button" class="plsb-arrow plsb-arrow--next" aria-label="Next slide" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+      </button>
+      <div class="plsb-nav" role="group" aria-label="Pre-launch story beats" hidden>
+        <div class="plsb-nav-pill">
+          
+          <button type="button" class="plsb-dot" aria-label="The product — WOWCube Entertainment System"></button>
+          
+        </div>
+        <button type="button" class="plsb-ctl" data-state="paused" aria-label="Play highlights" hidden>
+          <svg class="plsb-ctl-play" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg>
+          <svg class="plsb-ctl-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6 V18 M15.5 6 V18"/></svg>
+        </button>
+      </div>
+      </div>
+      </div>
+      
+      
+
+
+      
+
+      <div class="container">
+
+        
+        <div class="pl-handoff-strip pl-funnel-intro" id="pre-launch-funnel-intro">
+          
+          <h3>The page I wrote</h3>
+          <p>Copy top to bottom, built toward one ask: an email for the launch day discount.</p>
+          
+          
+          <figure class="pf-intro-frame">
+            <div class="pf-node-bar">
+              <span class="pf-bdots"><i></i><i></i><i></i></span>
+              <span class="pf-burl">get.wowcube.com</span>
+            </div>
+            <div class="pf-intro-view">
+              <img src="/assets/images/projects/wowcube-artifact.webp"
+                   alt="The get.wowcube.com pre-launch page: two hands holding the WOWCube out toward the camera under the “World&#39;s First Digital Puzzle Cube” headline, a black “Hurry Pre-Orders Open Soon” band with a claimed percentage meter and one email field, and the start of the “Shake-N-Twist” section with its twist, tap, tilt, and shake icons." loading="lazy"
+                   width="1200" height="2400">
+            </div>
+            
+            <figcaption class="plsb-shot-cap">The top of the page — the hero and the pre-order offer.</figcaption>
+            
+          </figure>
+          
+        </div>
+        
+
+
+        
+        <div class="pf-stage" id="pre-launch-funnel">
+        <div class="pf-bar">
+          <div class="pf-heading">
+            
+            <span class="section-label">The result, per 100</span>
+            
+            
+          </div>
+          <div class="pf-counters">
+            <span class="pf-count"><b data-pf-count="in">100</b> visitors in</span>
+            <span class="pf-count pf-count--gold"><b data-pf-count="out">15</b> signed up</span>
+          </div>
+        </div>
+        <div class="prelaunch-funnel">
+          <div class="pf-inflow anim-scope">
+            <div class="pf-lbl">
+              <span class="pf-lbl-h">Visitors</span>
+              <span class="pf-lbl-s">New to WOWCube</span>
+            </div>
+
+            <svg class="pf-grid" viewBox="0 0 220 258" role="img"
+                 aria-label="100 visitor dots, 15 of them ringed gold, pouring into the get.wowcube.com landing page below.">
+              <circle cx="20" cy="10" r="5" class="pf-in pf-in--primed" style="--r: 0"/><circle cx="40" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="60" cy="10" r="5" class="pf-in pf-in--primed" style="--r: 0"/><circle cx="80" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="100" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="120" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="140" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="160" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="180" cy="10" r="5" class="pf-in" style="--r: 0"/><circle cx="200" cy="10" r="5" class="pf-in pf-in--primed" style="--r: 0"/><circle cx="20" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="40" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="60" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="80" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="100" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="120" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="140" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="160" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="180" cy="28" r="5" class="pf-in pf-in--primed" style="--r: 1"/><circle cx="200" cy="28" r="5" class="pf-in" style="--r: 1"/><circle cx="20" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="40" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="60" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="80" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="100" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="120" cy="46" r="5" class="pf-in pf-in--primed" style="--r: 2"/><circle cx="140" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="160" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="180" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="200" cy="46" r="5" class="pf-in" style="--r: 2"/><circle cx="20" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="40" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="60" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="80" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="100" cy="64" r="5" class="pf-in pf-in--primed" style="--r: 3"/><circle cx="120" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="140" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="160" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="180" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="200" cy="64" r="5" class="pf-in" style="--r: 3"/><circle cx="20" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="40" cy="82" r="5" class="pf-in pf-in--primed" style="--r: 4"/><circle cx="60" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="80" cy="82" r="5" class="pf-in pf-in--primed" style="--r: 4"/><circle cx="100" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="120" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="140" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="160" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="180" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="200" cy="82" r="5" class="pf-in" style="--r: 4"/><circle cx="20" cy="100" r="5" class="pf-in pf-in--primed" style="--r: 5"/><circle cx="40" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="60" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="80" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="100" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="120" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="140" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="160" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="180" cy="100" r="5" class="pf-in" style="--r: 5"/><circle cx="200" cy="100" r="5" class="pf-in pf-in--primed" style="--r: 5"/><circle cx="20" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="40" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="60" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="80" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="100" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="120" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="140" cy="118" r="5" class="pf-in pf-in--primed" style="--r: 6"/><circle cx="160" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="180" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="200" cy="118" r="5" class="pf-in" style="--r: 6"/><circle cx="20" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="40" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="60" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="80" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="100" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="120" cy="136" r="5" class="pf-in pf-in--primed" style="--r: 7"/><circle cx="140" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="160" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="180" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="200" cy="136" r="5" class="pf-in" style="--r: 7"/><circle cx="20" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="40" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="60" cy="154" r="5" class="pf-in pf-in--primed" style="--r: 8"/><circle cx="80" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="100" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="120" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="140" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="160" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="180" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="200" cy="154" r="5" class="pf-in" style="--r: 8"/><circle cx="20" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="40" cy="172" r="5" class="pf-in pf-in--primed" style="--r: 9"/><circle cx="60" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="80" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="100" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="120" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="140" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="160" cy="172" r="5" class="pf-in" style="--r: 9"/><circle cx="180" cy="172" r="5" class="pf-in pf-in--primed" style="--r: 9"/><circle cx="200" cy="172" r="5" class="pf-in" style="--r: 9"/>
+              <path class="pf-current" d="M 65 184 C 65 214 88 228 102 248"/>
+              <path class="pf-current" d="M 110 184 L 110 250"/>
+              <path class="pf-current" d="M 155 184 C 155 214 132 228 118 248"/>
+            </svg>
+          </div>
+
+          <figure class="pf-node anim-scope">
+            <div class="pf-node-bar">
+              <span class="pf-bdots"><i></i><i></i><i></i></span>
+              <span class="pf-burl">get.wowcube.com</span>
+            </div>
+            <svg class="pf-funnel" viewBox="0 0 340 430" role="img"
+                 aria-label="The get.wowcube.com pre-launch page: two hands holding the WOWCube out toward the camera under the “World&#39;s First Digital Puzzle Cube” headline, a black “Hurry Pre-Orders Open Soon” band with a claimed percentage meter and one email field, and the start of the “Shake-N-Twist” section with its twist, tap, tilt, and shake icons.">
+              <defs>
+                <clipPath id="pf-funnel-clip">
+                  <path d="M 0 0 H 340 V 180 C 340 255 208 265 208 330 V 430 H 132 V 330 C 132 265 0 255 0 180 Z"/>
+                </clipPath>
+                <linearGradient id="pf-stem-fade" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#10101e" stop-opacity="0"/>
+                  <stop offset="0.45" stop-color="#10101e" stop-opacity="0.72"/>
+                  <stop offset="1" stop-color="#10101e" stop-opacity="0.97"/>
+                </linearGradient>
+              </defs>
+              <g clip-path="url(#pf-funnel-clip)">
+                <image class="pf-page" href="/assets/images/projects/wowcube-artifact.webp"
+                       x="0" y="0" width="340" height="584" preserveAspectRatio="xMidYMin slice"/>
+                <rect x="0" y="170" width="340" height="260" fill="url(#pf-stem-fade)"/>
+              </g>
+              <path class="pf-funnel-outline" d="M 0 0 H 340 V 180 C 340 255 208 265 208 330 V 430 H 132 V 330 C 132 265 0 255 0 180 Z"/>
+            </svg>
+          </figure>
+
+          <div class="pf-landing anim-scope">
+            <span class="pf-drop"><i class="pf-travel"></i></span>
+            <div class="pf-out-grid" role="img"
+                 aria-label="15 gold dots — the launch list.">
+              <i class="pf-out" style="--i:0"></i><i class="pf-out" style="--i:1"></i><i class="pf-out" style="--i:2"></i><i class="pf-out" style="--i:3"></i><i class="pf-out" style="--i:4"></i><i class="pf-out" style="--i:5"></i><i class="pf-out" style="--i:6"></i><i class="pf-out" style="--i:7"></i><i class="pf-out" style="--i:8"></i><i class="pf-out" style="--i:9"></i><i class="pf-out" style="--i:10"></i><i class="pf-out" style="--i:11"></i><i class="pf-out" style="--i:12"></i><i class="pf-out" style="--i:13"></i><i class="pf-out" style="--i:14"></i>
+            </div>
+            <p class="pf-out-stat"><b data-pf-stat>15%</b><span>of visitors signed up for the launch day discount</span></p>
+          </div>
+        </div>
+        </div>
+        
+
+
+        
+      </div>
+      
+      
+    </section>
+    
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+    
+    <section id="campaign-walkthrough" class="campaign-walkthrough-section campaign-walkthrough-section--browser" data-wt-desktop-capture data-wt-address="get.wowcube.com" style="--wt-wide-act: 2.2;" data-entry-pan="true" data-transit-taper="off" data-hud-label="Lead Generation Page">
+      <div class="campaign-walkthrough-runway">
+        <div class="campaign-walkthrough-sticky">
+          
+          <div class="container container--wide">
+            <div class="campaign-walkthrough-layout">
+
+              <div class="campaign-walkthrough-phone">
+                <div class="wt-phone wt-phone--browser">
+                  <div class="wt-phone-screen">
+                    <div class="wt-phone-scroll">
+                      <div class="igg-content">
+
+
+  <div class="igg-block igg-block--joined" data-focus="hero">
+    <img width="2000" height="1068" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-01-hero.webp" alt="The hero: two hands hold the black 2x2 WOWCube, its wooden-board game tiles running unbroken across three faces. Beside it, World's First Digital Puzzle Cube over two lines of sub-copy and a pink Get Discount button next to Watch Video." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="644" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-02-hurry-preorders.webp" alt="The offer band, on near-black: a close render of the cube mid-twist, its faces lit with game icons, on the left; on the right, Hurry Pre-Orders Open Soon, a line about the launch day deal, a part-filled 70% Claimed bar, one email field and a Get Discount button." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--phone-copy" data-focus="interaction">
+    <div class="igg-live-copy igg-live-copy--phone" aria-hidden="true" style="--lc-x:280;--lc-w:726;--lc-y:228;--lc-h:362;--lc-pad:4;--lc-inset:13;--lc-size:30.5;--lc-lh:1.3;--lc-color:#121416;--lc-bg:url(/assets/images/projects/wowcube-walkthrough/wowcube-a-03-shake-n-twist-ground.webp) 0 0/100% auto no-repeat #f3f3f3">
+      <p style="letter-spacing:-0.01em">With 8 connected modules, the 2x2 WOWCube&reg; Console blends the digital with the physical, giving you the ability to interact with virtual objects like they&rsquo;re real.</p>
+      <p class="igg-live-copy-at" style="--at-x:13;--at-y:164;--at-w:700;--at-h:38;font-weight:700;letter-spacing:0.02em;line-height:1.25;color:#5d61ff">CHANGE THE GAME WITH EACH MOVE YOU MAKE</p>
+      <div style="font-size:1.1em;font-weight:700;letter-spacing:0.06em;line-height:1.2;text-align:center;color:#0d1215">
+        <p class="igg-live-copy-at" style="--at-x:-17;--at-y:306;--at-w:150;--at-h:45">TWIST</p>
+        <p class="igg-live-copy-at" style="--at-x:155;--at-y:306;--at-w:150;--at-h:45">TAP</p>
+        <p class="igg-live-copy-at" style="--at-x:321;--at-y:306;--at-w:150;--at-h:45">TILT</p>
+        <p class="igg-live-copy-at" style="--at-x:499;--at-y:306;--at-w:150;--at-h:45">SHAKE</p>
+      </div>
+    </div>
+    <div class="igg-inline-video-host">
+      <video class="wt-lazy-video igg-inline-video" style="--iv-x: 50.75%; --iv-y: 21.4984%; --iv-w: 34.55%; --iv-h: 76.3844%; border-radius: 7.217% / 10.629%" muted loop playsinline preload="metadata" poster="/assets/images/projects/wowcube-walkthrough/wowcube-a-03-shake-n-twist-poster.webp" aria-label="The page’s Shake-N-Twist tile, playing: the cube tumbles and twists across a green field of donuts, candy and stars.">
+        <source src="/assets/images/projects/wowcube-walkthrough/wowcube-a-03-shake-n-twist-loop.webm" type="video/webm">
+        <source src="/assets/images/projects/wowcube-walkthrough/wowcube-a-03-shake-n-twist-loop.mp4" type="video/mp4">
+      </video>
+      <img width="2000" height="614" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-03-shake-n-twist.webp" alt="The interaction explainer: Shake-N-Twist over a paragraph about eight connected modules, then four labeled icons - Twist, Tap, Tilt, Shake. Right of the copy, the cube tumbles across a green field of donuts, candy and stars." data-alt-source="visual">
+    </div>
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--phone-copy" data-focus="press">
+    <div class="igg-live-copy igg-live-copy--phone" aria-hidden="true" style="--lc-x:530;--lc-w:940;--lc-y:354;--lc-h:162;--lc-pad:6;--lc-inset:10;--lc-size:40;--lc-lh:1.3;--lc-gap:0.4em;--lc-align:center;--lc-color:#fff;--lc-bg:url(/assets/images/projects/wowcube-walkthrough/wowcube-a-04-press-testimonial-ground.webp) 0 0/100% auto no-repeat #5a4cf2">
+      <p style="font-style:italic;text-wrap:balance">&ldquo;It&rsquo;s the most incredible thing I have seen in all time.&rdquo;</p>
+      <p style="font-weight:700;font-size:0.95em;letter-spacing:0.06em">STEVE WOZNIAK - CO-FOUNDER OF APPLE INC</p>
+    </div>
+    <img width="2000" height="2012" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-04-press-testimonial.webp" alt="The press module on a blue-to-purple gradient: five stars over Rated by Press &amp; Reviewers, a Steve Wozniak quote credited to the Apple co-founder, a render of the lit cube, two rows of press wordmarks (BBC, New Atlas, CNET, MakeUseOf, Gizmodo, a CQ monogram, Popular Mechanics, VentureBeat, The Times and Expresso), a row of award badges, and below them three pull quotes from Yanko Design, Stuff and Forbes with each outlet’s logo." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--phone-copy">
+    <div class="igg-live-copy igg-live-copy--phone" aria-hidden="true" style="--lc-x:1090;--lc-w:640;--lc-y:349;--lc-h:316;--lc-size:33;--lc-lh:1.15;--lc-weight:700;--lc-color:#0e1316;--lc-bg:url(/assets/images/projects/wowcube-walkthrough/wowcube-a-05-new-dimension-ground.webp) 0 0/100% auto no-repeat #f2f4f3">
+      <div style="letter-spacing:0.03em">
+        <p class="igg-live-copy-at" style="--at-x:13;--at-y:0;--at-w:262;--at-h:100">UP TO 5 HOURS OF PLAY TIME</p>
+        <p class="igg-live-copy-at" style="--at-x:383;--at-y:0;--at-w:247;--at-h:100">IOS / ANDROID COMPATIBILITY</p>
+        <p class="igg-live-copy-at" style="--at-x:13;--at-y:101;--at-w:262;--at-h:100">24 HD SCREENS</p>
+        <p class="igg-live-copy-at" style="--at-x:383;--at-y:101;--at-w:247;--at-h:100">AGES 4+</p>
+        <p class="igg-live-copy-at" style="--at-x:13;--at-y:202;--at-w:262;--at-h:100">6 AXIS GYRO + ACCELEROMETER</p>
+        <p class="igg-live-copy-at" style="--at-x:383;--at-y:202;--at-w:247;--at-h:100">TACTILE + AUDITORY FEEDBACK</p>
+      </div>
+    </div>
+    <img width="2000" height="935" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-05-new-dimension.webp" alt="The spec module: a man out of focus holds the cube mid-twist on the left; on the right, The New Dimension Of Gaming Consoles over a six-cell icon grid - up to 5 hours of play time, 24 HD screens, 6-axis gyro and accelerometer, iOS/Android compatibility, ages 4+, tactile and auditory feedback." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="637" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-06-completely-customizable.webp" alt="Completely Customizable: copy about downloading games and widgets and arranging them from a phone, beside a phone screenshot of the WOWCube app’s game store." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--phone-copy" data-focus="durable">
+    <div class="igg-live-copy igg-live-copy--phone" aria-hidden="true" style="--lc-x:1006;--lc-w:714;--lc-y:340;--lc-h:130;--lc-pad:16;--lc-inset:20;--lc-size:34;--lc-lh:1.4;--lc-color:#0f1112;--lc-bg:#fff">
+      <p>Play confidently with scratch and drop resistant tempered glass, with an anti-fingerprint coating. WOWCube&reg; Console is <span class="wt-underline">battle-tested and fun-approved</span>.</p>
+    </div>
+    <img width="2000" height="670" data-callout-image="wowcube-a-07-exceptionally-durable.webp" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-07-exceptionally-durable.webp" alt="Exceptionally Durable: hands turning the cube, beside copy about scratch- and drop-resistant tempered glass with an anti-fingerprint coating." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="any-genre">
+    <img width="2000" height="1386" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-08-any-genre.webp" alt="A black-to-purple band reading any genre for any age, with a row of category icons - word games, arcade, puzzles, fidget games, mazes and more - a See All Games &amp; Apps button, a strip of game thumbnails, and a render of the cube." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined" data-focus="command-center">
+    <img width="2000" height="1312" data-callout-image="wowcube-a-09-command-center.webp" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-09-command-center.webp" alt="Command Center In A Cube: the cube sits on a desk beside a keyboard, its faces showing an Instagram photo, a calendar reminder, a Tesla stock ticker at 418.32, and a 72&deg;F weather tile, next to copy about running widgets and smart home controls on its faces. Below it, Decorate Your Space: copy about using the cube as a smart lamp, photo display, or ambient visualizer, beside a render of it glowing orange, purple, and blue." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined igg-block--phone-copy" data-focus="stem">
+    <div class="igg-live-copy igg-live-copy--phone" aria-hidden="true" style="--lc-x:1006;--lc-w:714;--lc-y:330;--lc-h:200;--lc-pad:16;--lc-inset:20;--lc-size:34;--lc-lh:1.4;--lc-gap:0.6em;--lc-color:#131516;--lc-bg:#fff">
+      <p>Reduce stress and improve cognitive functions, motor skills, and three-dimensional thinking. Stay sharp &amp; feel more relaxed.</p>
+      <p style="font-weight:700;letter-spacing:0.04em;color:#5c62ff">STEM CERTIFIED AS AN EDUCATIONAL TOY</p>
+    </div>
+    <img width="2000" height="713" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-11-give-brain.webp" alt="Give Your Brain What It Needs: a woman turns the cube in both hands under a STEM.org Authenticated Educational Product badge; right of the photo, copy about stress, cognitive function, motor skills and three-dimensional thinking, closing on a line about STEM certification." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="780" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-12-open-platform.webp" alt="Open Platform for Endless Games &amp; Apps: copy about building WOWGames and WOWApps against an open API and SDK, beside a laptop with two editor windows over its screen, one showing the cube in a 3D view, the other code." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="599" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-13-gaming-experience.webp" alt="A dark banner reading A Gaming Experience So Immersive, You'll Never Get Bored, over a tilted collage of people playing with the cube." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block igg-block--joined">
+    <img width="2000" height="416" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-14-join-waitlist.webp" alt="The waitlist form on white: Join Waitlist &amp; Get Important Launch Updates over a single email field, a pink Get Discount button, and a line reading We respect your privacy." data-alt-source="visual">
+  </div>
+
+  <div class="igg-block">
+    <img width="2000" height="1125" src="/assets/images/projects/wowcube-walkthrough/wowcube-a-15-whats-in-box.webp" alt="What's In The Box: the cube, its dock station, a USB-C cable, a wall charger and a $30 WOWCube prepaid card photographed in a row, each named on a labeled icon beneath." data-alt-source="visual">
+  </div>
+
+</div>
+
+                    </div>
+                    <svg class="walkthrough-spot-svg" viewBox="0 0 896 672" preserveAspectRatio="none" width="100%" height="100%" aria-hidden="true">
+                      <defs>
+                        <filter id="wt-spot-goo-0" filterUnits="userSpaceOnUse" x="-50" y="-50" width="996" height="772">
+                          <feGaussianBlur in="SourceGraphic" stdDeviation="0.1" result="blur"/>
+                          <feColorMatrix in="blur" mode="matrix"
+                            values="1 0 0 0 0
+                                    0 1 0 0 0
+                                    0 0 1 0 0
+                                    0 0 0 24 -10" result="goo"/>
+                        </filter>
+                        <mask id="wt-spot-mask-0" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-50" y="-50" width="996" height="772">
+                          <rect x="-50" y="-50" width="996" height="772" fill="white"/>
+                          <g filter="url(#wt-spot-goo-0)">
+                            <rect class="wt-spot-blob wt-spot-blob--trail" fill="black" rx="8" ry="8"/>
+                            <line class="wt-spot-blob wt-spot-blob--bridge" stroke="black" stroke-width="0" stroke-linecap="round" x1="0" y1="0" x2="0" y2="0"/>
+                            <rect class="wt-spot-blob wt-spot-blob--lead"  fill="black" rx="8" ry="8"/>
+                          </g>
+                        </mask>
+                      </defs>
+                      <rect class="wt-spot-overlay" x="0" y="0" width="896" height="672"
+                            fill="rgba(26,26,46,0.55)" mask="url(#wt-spot-mask-0)"/>
+                    </svg>
+                  </div>
+                  
+                  <div class="wt-browser-chrome" aria-hidden="true">
+                    <span class="wt-browser-dot wt-browser-dot--close"></span>
+                    <span class="wt-browser-dot wt-browser-dot--min"></span>
+                    <span class="wt-browser-dot wt-browser-dot--max"></span>
+                    <span class="wt-browser-url">get.wowcube.com</span>
+                  </div>
+                  
+                </div>
+              </div>
+
+              <div class="campaign-walkthrough-annotations">
+                <div class="walkthrough-heading">
+                  <h2 class="walkthrough-heading-title">Lead Generation Page</h2>
+                  <p class="walkthrough-heading-subtitle">What I wrote and why.</p>
+                </div>
+                <div class="walkthrough-annotation-slot">
+                  
+                  <div class="walkthrough-annotation" data-annotation="hero" data-hold-scale="1.25" data-pop-out="true" data-region-y="0.2013" data-region-h="0.4635" data-region-x="0.14" data-region-w="0.57" data-region-x2="0.34" data-region-m-y="0.2013" data-region-m-h="0.4635" data-region-m-x="0.13" data-region-m-w="0.42" data-region-m-x2="0.49">
+                    <span class="walkthrough-annotation-label">Explained by Comparison</span>
+                    
+                    <p class="walkthrough-annotation-text">Nothing like it was in stores yet, so the headline starts from a puzzle everyone <span class="tie">has tried.</span></p>
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="interaction" data-hold-scale="1.25" data-pop-out="true" data-region-y="0.235" data-region-h="0.725" data-region-x="0.135" data-region-w="0.365">
+                    <span class="walkthrough-annotation-label">How You Play It</span>
+                    
+                    <p class="walkthrough-annotation-text">Shoppers had never held one, so the page spells out four moves. Once they have names, a reader can picture the cube in <span class="tie">their hands.</span></p>
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="press" data-hold-scale="1.25" data-pop-out="true" data-region-y="0.075" data-region-h="0.485" data-region-x="0.235" data-region-w="0.53" data-region-m-y="0.085" data-region-m-h="0.39" data-region-m-x="0.26" data-region-m-w="0.48">
+                    <span class="walkthrough-annotation-label">Wozniak as the Verdict</span>
+                    
+                    <p class="walkthrough-annotation-text">The strongest line is borrowed from Apple’s co-founder. It sits above ten press logos, as <span class="tie">it should.</span></p>
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="durable" data-pop-out="true" data-region-y="0.261" data-region-h="0.455" data-region-x="0.49" data-region-w="0.38" data-region-m-y="0.261" data-region-m-h="0.605" data-region-m-x="0.49" data-region-m-w="0.38">
+                    <span class="walkthrough-annotation-label">Tough Enough to Play With</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="durable">I led with play, so the glass and coating read as what makes it safe. The closing line pairs tough <span class="tie">with fun.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="durable" data-anchor-image="wowcube-a-07-exceptionally-durable.webp" data-anchor-x="0.6575" data-anchor-y="0.6418" data-anchor-w="0.187" data-anchor-h="0.0269" data-anchor-underline="true" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="any-genre" data-hold-scale="1.25" data-pop-out="true" data-region-y="0.12" data-region-h="0.44" data-region-x="0.135" data-region-w="0.34">
+                    <span class="walkthrough-annotation-label">One Button to Every Game</span>
+                    
+                    <p class="walkthrough-annotation-text">This band’s button opened <a href="#games">the games page</a>, where I wrote the <span class="tie">game blurbs.</span></p>
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="command-center" data-callout-zoom="true" data-pop-out="true">
+                    <span class="walkthrough-annotation-label">Reasons to Keep It Near</span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="command-center-widgets" data-zoom-y="0" data-zoom-h="0.48" data-zoom-x="0.115" data-zoom-w="0.755" data-zoom-m-y="0" data-zoom-m-h="0.46" data-zoom-m-x="0.13" data-zoom-m-w="0.28">Games alone make it a toy someone outgrows. So I gave its calendar, stocks, and weather their <span class="tie">own section.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="command-center-widgets" data-anchor-image="wowcube-a-09-command-center.webp" data-anchor-x="0.135" data-anchor-y="0" data-anchor-w="0.715" data-anchor-h="0.4657" hidden></span>
+                    
+                    
+                    <p class="walkthrough-annotation-text walkthrough-callout-text" data-callout-ref="command-center-decor" data-zoom-y="0.5" data-zoom-h="0.48" data-zoom-x="0.115" data-zoom-w="0.755" data-zoom-m-y="0.66" data-zoom-m-h="0.15" data-zoom-m-x="0.14" data-zoom-m-w="0.35">Decor came right after the widgets, so the cube has a use in rooms with <span class="tie">no desk.</span></p>
+                    
+                    <span class="walkthrough-callout-anchor" data-callout-ref="command-center-decor" data-anchor-image="wowcube-a-09-command-center.webp" data-anchor-x="0.1425" data-anchor-y="0.5175" data-anchor-w="0.7125" data-anchor-h="0.4436" hidden></span>
+                    
+                    
+                    
+                  </div>
+                  
+                  <div class="walkthrough-annotation" data-annotation="stem" data-hold-scale="1.25" data-pop-out="true" data-region-y="0.0547" data-region-h="0.9341" data-region-x="0.167" data-region-w="0.687" data-region-m-y="0.0547" data-region-m-h="0.9341" data-region-m-x="0.17" data-region-m-w="0.42" data-region-m-x2="0.434">
+                    <span class="walkthrough-annotation-label">The Permission Slip</span>
+                    
+                    <p class="walkthrough-annotation-text">A toy with 24 screens needs an adult reason. The certification badge gives one, which frees the copy to stay on stress and cognition instead of defending <span class="tie">screen time.</span></p>
+                    
+                  </div>
+                  
+                </div>
+                
+                
+                <div class="walkthrough-progress" role="group" aria-label="Walkthrough controls">
+                  <div class="walkthrough-progress-rail">
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="0" type="button" aria-label="Go to Explained by Comparison" title="Explained by Comparison"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="1" type="button" aria-label="Go to How You Play It" title="How You Play It"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="2" type="button" aria-label="Go to Wozniak as the Verdict" title="Wozniak as the Verdict"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="3" type="button" aria-label="Go to Tough Enough to Play With" title="Tough Enough to Play With"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="4" type="button" aria-label="Go to One Button to Every Game" title="One Button to Every Game"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="5" type="button" aria-label="Go to Reasons to Keep It Near" title="Reasons to Keep It Near"></button>
+                    
+                    <button class="walkthrough-progress-dot" data-progress-dot="6" type="button" aria-label="Go to The Permission Slip" title="The Permission Slip"></button>
+                    
+                  </div>
+                  <div class="wt-ctl-row">
+                    <button class="walkthrough-progress-nav" data-progress-nav="prev" type="button" aria-label="Previous stop" title="Previous stop">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-left"/></svg>
+                    </button>
+                    <button class="wt-ctl-count" type="button" aria-expanded="false" title="All stops">
+                      <span class="wt-ctl-count-text">7 stops</span>
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-up"/></svg>
+                    </button>
+                    <button class="walkthrough-progress-nav" data-progress-nav="next" type="button" aria-label="Next stop" title="Next stop">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+                    </button>
+                    <span class="wt-ctl-gap"></span>
+                    <button class="wt-ctl-btn wt-ctl-restart" type="button" title="Restart the walkthrough">
+                      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4v6h6M3.51 15a9 9 0 1 0 2.13-9.36L1 10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                      <span class="wt-ctl-label">Restart</span>
+                    </button>
+                    <button class="wt-ctl-btn wt-ctl-skip" type="button" title="Skip the walkthrough">
+                      Skip
+                      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10M3.5 8.5L8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                  </div>
+                  <ol class="wt-chapters" hidden>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="0" type="button">Explained by Comparison</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="1" type="button">How You Play It</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="2" type="button">Wozniak as the Verdict</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="3" type="button">Tough Enough to Play With</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="4" type="button">One Button to Every Game</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="5" type="button">Reasons to Keep It Near</button></li>
+                    
+                    <li><button class="wt-chapter" data-wt-chapter="6" type="button">The Permission Slip</button></li>
+                    
+                  </ol>
+                </div>
+                
+              </div>
+
+              <svg class="walkthrough-lines" aria-hidden="true"></svg>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+    
+
+
+    
+    
+
+
+
+
+    
+    <section id="games" class="chl exh" data-hud-label="Every blurb on the games list" aria-labelledby="games-title">
+      <div class="container">
+        
+        
+        <div class="chl-heading">
+          
+          <span class="section-label">Games page</span>
+          
+          <h2 class="chl-title" id="games-title">Every blurb on the games list</h2>
+        </div>
+        
+
+        <div class="chl-rows">
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <figure class="chl-row chl-row--wide exh-row exh-row--panel">
+          
+          <figcaption class="chl-row-copy">
+            
+            
+            
+            
+          </figcaption>
+
+            
+            <div class="exh-body pnl pnl--sheet pnl--page" data-pnl-focus data-pnl-cube="margin">
+              
+              <div class="pnl-page-open"><div class="pnl-page-shot"><img src="/assets/images/projects/wowcube-walkthrough/wowcube-games-01-intro.webp" alt="The page opens on a two-line headline, We&#39;re constantly adding new games to our library, with constantly adding in violet, over Check back soon to see new titles. Below it, three rounded game screens sit edge to edge: a brick-breaker mid-hit on black, a grid of candies and cakes on pink, and a starfighter firing blue lightning through space." data-alt-source="visual" width="1000" height="479" loading="lazy"></div><div class="pnl-page-shot pnl-page-shot--zoom"><img src="/assets/images/projects/wowcube-walkthrough/wowcube-games-02-games-list.webp" alt="The heading games list, in dark grey lowercase." data-alt-source="visual" width="1000" height="106" loading="lazy"></div></div>
+              
+              
+              <ol class="pnl-states" role="list">
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-03-arkanoid.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Arkanoid</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Turn and tilt the cube to control the ball with WOWCube® Console’s <mark class="pnl-mark">accelerometer and gyroscope</mark>. Break all the blocks by deflecting the ball into rows of bricks. Clear the screen of all blocks to advance to the next level.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">Hardware in a Game Blurb</p>
+                    <p class="pnl-why-text">Arkanoid leads the list, so I gave its blurb a second job. It names both motion sensors, and a familiar brick breaker shows what they’re for.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-04-bonbon.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">BonBon</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">This WOWCube® Console original <mark class="pnl-mark">brings a little sweetness to your day</mark> with bright colors and delectable candies. Twist the cube to slide candies on a grid and merge them to create new candies. Based on the game 2048.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">A Sweet Opener</p>
+                    <p class="pnl-why-text">A candy game earns a pun, so its first line works sweetness both ways.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-05-butterflies.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Butterflies</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Bring separated wings back together and bring butterflies to life! Find the corresponding wing colors and match them together by twisting the cube to create full butterflies. With each level, you’ll have an additional butterfly to assemble, all at the same time.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-06-classic-cube.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Classic Cube</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Starting with a randomized configuration, your challenge is to unshuffle the pattern so each side of the cube is one color. Solve the puzzle using <mark class="pnl-mark">the same methods you would with a 3x3x3 cube</mark>.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">A Line for Cubers</p>
+                    <p class="pnl-why-text">WOWCube is built as a 2x2, so anyone who solves a standard 3x3 would wonder whether their skills carry over. I ended on the answer.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-07-cut-the-rope.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Cut the Rope</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">The world-famous mobile game feels more at home than ever on WOWCube® Console as you cut the rope in the most natural feeling way: by twisting the cube! Get all the candy into Om Nom’s mouth while dodging traps and obstacles.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-08-eat-the-pizza.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Eat The Pizza</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Om Nom, the little green monster <mark class="pnl-mark">you might recognize from Cut the Rope</mark>, doesn’t just love candy — he also adores pizza! Twist WOWCube® Console to collect ingredients, bake the pizza, and feed Om Nom. The higher the level, the more ingredients you’ll need to collect.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">Introducing Om Nom</p>
+                    <p class="pnl-why-text">Om Nom came over from Cut the Rope, right above, and I tied him to it. Anyone who’s played it already knows who’s hungry.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-09-hyperspace.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Hyperspace</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Enemy ships flying across the cube’s surface attack as soon as they’re in view. Compete with your friends to inflict the most damage on enemy ships. Bonus items and extra weapons are everywhere — including in the wreckage of enemy ships.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-10-key-of-light.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Key Of Light</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">In this game, <mark class="pnl-mark">the light is literally your key</mark>. Make your way through the maze by opening locks with light. The further you go, the more obstacles you’ll encounter, and each new puzzle becomes progressively harder to crack.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">A Title That Explains the Game</p>
+                    <p class="pnl-why-text">My first line takes the game’s name literally, and the rules follow from it.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-11-labyrinth.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Labyrinth</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Fight gravity or leverage it to your advantage in order to avoid the obstacles that make this maze famous. New twists keep you on your toes, but you might just manage to escape!</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-12-ladybug.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Ladybug</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Arrange chaotically scattered road segments to guide the Ladybug to sweet berries. But beware! Lots of obstacles will get in your way, and the game is over if you can’t twist the cube fast enough to give the Ladybug a path to crawl on.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-13-monster-math.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Monster Math</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text"><mark class="pnl-mark">The best game to get any kid excited about math!</mark> Solve equations by twisting the WOWCube® Console’s faces.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">Written to the Parent</p>
+                    <p class="pnl-why-text">A kid plays it, but a parent buys it. So I opened on what a parent hopes for and kept the rules to one sentence.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-14-playball.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">PlayBall</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">One of the very first computer games ever created, reincarnated in 3D. Complete mazes by twisting the sides of the WOWCube® Console, as well as tilting the device to roll the ball in the desired direction.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-15-shapes.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Shapes</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Twist the cube to piece together and complete shapes. On the first level, you have one shape to complete on one side. With each subsequent level, you get an additional shape that you need to work on without messing up other figures.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-16-space-invaders-cubed.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Space Invaders Cubed</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Protect the universe from space invaders! The entire cube surface is your battlefield. By twisting the cube, blast the enemy spaceships into remote corners of the universe. Experience a <mark class="pnl-mark">3-dimensional twist on an iconic classic</mark>.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  <div class="pnl-why">
+                    
+                    <p class="pnl-why-label">Two Kinds of Twist</p>
+                    <p class="pnl-why-text">Most of these games are played by twisting the cube, so I closed on the word in both senses.</p>
+                  </div>
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-17-steam-pipes.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Steam Pipes</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Assemble a closed pipeline to keep steam leaks at bay. With Steam Pipes, twist the cube to connect pipes of varying shapes together without springing new leaks. Advance to the next level once all steam leaks are closed!</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-18-2048.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">2048</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Slide numbered tiles on a grid to combine them until the tile displays the number 2048. The game starts with two randomly placed tiles of 2, and new tiles of 2 or 4 are continually added after every move.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-19-60s-game.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">60s Game</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Complete six rings of different diameters so that they’re all closed on one side of the cube.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+              </ol>
+              
+              <div class="pnl-part"><h4 class="pnl-part-head pnl-part-head--shot"><span class="pnl-page-shot pnl-page-shot--zoom"><img src="/assets/images/projects/wowcube-walkthrough/wowcube-games-20-enhance-any-space.webp" alt="The heading Enhance Any Space, in dark grey." data-alt-source="visual" width="1000" height="106" loading="lazy"></span></h4><div class="pnl-why"><p class="pnl-why-label">Decor, Apart From the Games</p><p class="pnl-why-text">I set the ambient apps apart from the games, so the cube earns its spot on a shelf when nobody is playing.</p></div></div>
+              <ol class="pnl-states" role="list">
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-21-aquarium.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Aquarium</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Watch and care for your very own pet clownfish! Feed it by tapping the topmost side of the cube, and watch it grow over time. Aquarium is the perfect app for using WOWCube® as decoration while not in use.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+                <li class="pnl-state">
+                  
+                  
+                  <div class="pnl-box pnl-box--tile">
+                    <img class="pnl-tile" src="/assets/images/projects/wowcube-games-tiles/wowcube-tile-22-smart-lamp.webp" alt="" width="64" height="64" loading="lazy">
+                    
+                    
+                    <p class="pnl-h">Smart Lamp &amp; Bubbles</p>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <p class="pnl-text">Transform WOWCube® Console into a piece of ambient decor and enjoy a kaleidoscope of colors and geometric shapes. The shapes bubble up to the top, imitating the hypnotizing properties of a lava lamp.</p>
+                    
+                    
+                    
+                    
+                  </div>
+                  
+                </li>
+                
+              </ol>
+              
+            </div>
+
+          </figure>
+          
+          
+          
+          
+        </div>
+
+        
+      </div>
+      
+    </section>
+
+
+
+
+    
+    
+
+
+    
+
+
+    
+
+
+    
+
+
+
+
+    
+
+
+    
+
+
+    
+
+    
+    <section class="project-pagination" data-hud-label="Up Next" aria-label="Project pagination">
+      <div class="container">
+        
+        <div class="pagination-grid">
+          <a class="pagination-card pagination-card--prev" href="/projects/360ball/" rel="prev">
+            <span class="pagination-direction" aria-hidden="true">&larr;</span>
+            <div class="pagination-meta">
+              <span class="pagination-label">Previous</span>
+              <span class="pagination-title">360ball</span>
+              
+            </div>
+            
+            <div class="pagination-thumb">
+              <img src="/assets/images/projects/360ball-hero.webp" alt="" style="--img-tone: #657d76" loading="lazy">
+            </div>
+            
+          </a>
+          <a class="pagination-card pagination-card--next" href="/projects/source-timestrike/" rel="next">
+            <span class="pagination-direction" aria-hidden="true">&rarr;</span>
+            <div class="pagination-meta">
+              <span class="pagination-label">Next</span>
+              <span class="pagination-title">SOURCE &amp; TimeStrike</span>
+              <span class="pagination-client">Adventure Together</span>
+            </div>
+            
+            <div class="pagination-thumb">
+              <img src="/assets/images/projects/source-timestrike-hero.webp" alt="" style="--img-tone: #3b3d35" loading="lazy">
+            </div>
+            
+          </a>
+        </div>
+      </div>
+    </section>
+    
+
+
+    
+
+  </main>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-container">
+    <div class="footer-contact">
+      <p class="section-label footer-eyebrow">Contact</p>
+      <svg class="footer-mark" viewBox="0 0 304 288" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="footer-mark-gradient" x1="0" y1="0" x2="304" y2="0" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#B2DFDB"/>
+            <stop offset=".55" stop-color="#5DBDB4"/>
+            <stop offset="1" stop-color="#26A69A"/>
+          </linearGradient>
+        </defs>
+        <g fill="none" stroke="url(#footer-mark-gradient)" stroke-width="40">
+          <path d="M108,0V224A44,44 0 0 1 20,224" pathLength="1"/>
+          <path d="M218,0V288" pathLength="1"/>
+          <path d="M128,132H198" pathLength="1"/>
+          <path d="M238,20A46,46 0 0 1 238,112" pathLength="1"/>
+        </g>
+      </svg>
+      <nav class="footer-links" aria-label="Contact">
+        <a href="mailto:hello@jakobpicciotto.com" class="footer-link footer-link--email">hello@jakobpicciotto.com</a>
+        <a href="https://www.linkedin.com/in/jakob-picciotto/" class="footer-link" target="_blank" rel="noopener">linkedin.com/in/jakob-picciotto</a>
+      </nav>
+      <p class="footer-location">Seattle, WA</p>
+    </div>
+    <p class="footer-text">&copy; 2026 Jakob Picciotto</p>
+  </div>
+</footer>
+<script src="/assets/js/footer-monogram.js" defer></script>
+
+
+  
+  <script src="/assets/js/project-hud.js" defer></script>
+  <script src="/assets/js/motion/viewport.js" defer></script>
+  <script src="/assets/js/walkthrough-shared.js" defer></script>
+  <script src="/assets/js/walkthrough-geometry.js" defer></script>
+  <script src="/assets/js/motion/callout-graph.js" defer></script>
+  <script src="/assets/js/motion/spotlight-pinned.js" defer></script>
+  <script src="/assets/js/motion/connector-lines.js" defer></script>
+  <script src="/assets/js/motion/keyboard-nav-pinned.js" defer></script>
+  <script src="/assets/js/motion/lens-copy.js" defer></script>
+  <script src="/assets/js/motion/popout-pinned.js" defer></script>
+  <script src="/assets/js/motion/spotlight-synced.js" defer></script>
+  <script src="/assets/js/motion/lens-synced.js" defer></script>
+  <script src="/assets/js/motion/keyboard-nav-synced.js" defer></script>
+  <script src="/assets/js/motion/walkthrough-interleaved.js" defer></script>
+  <script src="/assets/js/motion/elastic-dwell.js" defer></script>
+  <script src="/assets/js/motion/storyboard-catch.js" defer></script>
+  <script src="/assets/js/walkthrough-pinned.js" defer></script>
+  <script src="/assets/js/walkthrough-mobile.js" defer></script>
+  <script src="/assets/js/walkthrough-static.js" defer></script>
+  <script src="/assets/js/walkthrough-embers.js" defer></script>
+  <script src="/assets/js/walkthrough-carousel.js" defer></script>
+  <script src="/assets/js/walkthrough-before-after.js" defer></script>
+  <script src="/assets/js/document-reader.js" defer></script>
+  <script src="/assets/js/attribution-typewriter.js" defer></script>
+  <script src="/assets/js/motion/key-results-entrance-scrubbed.js" defer></script>
+  <script src="/assets/js/motion/key-results-entrance-native.js" defer></script>
+  <script src="/assets/js/motion/key-results.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/storyboard.js" defer></script>
+  <script src="/assets/js/motion/storyboard-linger.js" defer></script>
+  <script src="/assets/js/storyboard-fit.js" defer></script>
+  <script src="/assets/js/funnel-cohort.js" defer></script>
+  <script src="/assets/js/related-filter.js" defer></script>
+  <script src="/assets/js/focal-crop.js" defer></script>
+  <script src="/assets/js/strategy-section.js" defer></script>
+  <script src="/assets/js/adaptive-glass.js" defer></script>
+  <script src="/assets/js/hero-odometer.js" defer></script>
+  <script src="/assets/js/hero-chips.js" defer></script>
+  <script src="/assets/js/walkthrough-controls.js" defer></script>
+  <script src="/assets/js/media-warm.js" defer></script>
+
+
+
+
+  <script src="/assets/js/glass/core.js" defer></script>
+
+
+  <script src="/assets/js/glass/panes.js" defer></script>
+  <script src="/assets/js/glass/looks.js" defer></script>
+  <script src="/assets/js/storyboard-glass.js" defer></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <script src="/assets/js/panel-focus.js" defer></script>
+
+
+
+
+  <script src="/assets/js/glass/loupe.js" data-loupe="grow plain deep" defer></script>
+
+
+  <script src="/assets/js/glass/cube.js" defer></script>
+  <script src="/assets/js/panel-cube.js" defer></script>
+
+</body>
+</html>
